@@ -25,9 +25,9 @@ software configurable input/output
 See [product brief](../blob/master/FIX) for a summary of product features and benefits.
 
 ### Featured Products
-[Analog Devices ADM2867E](https://www.analog.com/en/products/adm2867e.html): Isolated RS-485/RS-422 transceiver
-[Analog Devices AD74413R](https://www.analog.com/media/en/technical-documentation/data-sheets/AD74413R.pdf): Quad channel software configurable I/O
-[Analog Devices ADuCM4050](https://www.semitron.de/ultra-low-power-mcu-enables-10-times-system-level-power-savings-and-floating-point-operation-in-iot-applications/): ARM® Cortex®-M4F
+[Analog Devices ADM2867E](https://www.analog.com/en/products/adm2867e.html): Isolated RS-485/RS-422 transceiver  
+[Analog Devices AD74413R](https://www.analog.com/media/en/technical-documentation/data-sheets/AD74413R.pdf): Quad channel software configurable I/O  
+[Analog Devices ADuCM4050](https://www.semitron.de/ultra-low-power-mcu-enables-10-times-system-level-power-savings-and-floating-point-operation-in-iot-applications/): ARM® Cortex®-M4F  
 
 ANION: Do we want to link to Semitron or ADI pages above? Check when AD74413R is ready.
 

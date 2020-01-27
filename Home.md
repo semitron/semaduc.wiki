@@ -1,1 +1,1 @@
-Welcome to the semaduc wiki!
+# SEMADUC Kit: A Flexible Signal-Chain Evaluation and Prototyping Platform

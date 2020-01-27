@@ -27,9 +27,9 @@ software configurable input/output
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
-[Analog Devices ADuCM4050](https://www.arrow.com/en/products/search?cat=&q=ADuCM4050&r=true): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
-[Analog Devices ADXL356](https://www.arrow.com/en/products/search?cat=&q=ADXL356&r=true): 3-axis accelerometer serves as a vibration sensor  
-[Analog Devices LTC5800-IPM](https://www.arrow.com/en/products/search?q=LTC5800-IPM&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;): SmartMesh IP 2.4 GHz, 802.15.4e SoC as either a wireless mote, e-manager, or access point mote in a SmartMesh IP network  
+[Analog Devices ADuCM4050](): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
+[Analog Devices ADXL356](): 3-axis accelerometer serves as a vibration sensor  
+[Analog Devices LTC5800-IPM](): SmartMesh IP 2.4 GHz, 802.15.4e SoC as either a wireless mote, e-manager, or access point mote in a SmartMesh IP network  
 
 ## Next Steps
 * [Quick Start](Quick-Start)

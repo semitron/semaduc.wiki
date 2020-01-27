@@ -1,10 +1,6 @@
 # SEMADUC Kit: A Flexible Signal-Chain Evaluation and Prototyping Platform
 
-The SEMADUC Kit is a modular prototyping and development platform designed to help designers quickly build a signal chain that is ideal for their
-application needs. 
-The SEMADUC Kit includes an ARM® Cortex® M4F-based
-MCU base-board and an adapter board that is compatible with the Click interface (MikroBUS™). Also included are two Mikroe Click Boards™ based on two
-new offerings from Analog Devices - Isolated RS-485/RS-422 transceiver (ADM2867E) and a quad channel software configurable I/O (AD74413R). By adopting the standard MikroBUS™ and Mikroe Click Boards™ form-factor and ecosystem, the kit can be expanded by selecting from among hundreds of Click Boards™ covering sensing, wireless or wired communication, power and many more technologies.
+The SEMADUC Kit is a modular prototyping and development platform which helps designers quickly build a signal chain that is ideal for their application needs. By adopting the standard MikroBUS™ and Mikroe Click Boards™ form-factor and ecosystem, the kit can be expanded by selecting from among hundreds of Click Boards™ covering sensing, wireless or wired communication, power and many more technologies.
 
 ## SEMADUC Kit contents:
 * EV-COG-AD4050LZ: Ultra-low power
@@ -21,13 +17,20 @@ ADM2867E)
 software configurable input/output
 (Based on ADI part #: AD74413R)
 
+### Product Photo
+
+### Block Diagram
+
 ### Further Details
-See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
+See [product brief](../blob/master/FIX) for a summary of product features and benefits.
 
 ### Featured Products
-[Analog Devices ADuCM4050](): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
-[Analog Devices ADXL356](): 3-axis accelerometer serves as a vibration sensor  
-[Analog Devices LTC5800-IPM](): SmartMesh IP 2.4 GHz, 802.15.4e SoC as either a wireless mote, e-manager, or access point mote in a SmartMesh IP network  
+[Analog Devices ADM2867E](https://www.analog.com/en/products/adm2867e.html): Isolated RS-485/RS-422 transceiver
+[Analog Devices AD74413R](https://www.analog.com/media/en/technical-documentation/data-sheets/AD74413R.pdf): Quad channel software configurable I/O
+[Analog Devices ADuCM4050](https://www.semitron.de/ultra-low-power-mcu-enables-10-times-system-level-power-savings-and-floating-point-operation-in-iot-applications/): ARM® Cortex®-M4F
+
+ANION: Do we want to link to Semitron or ADI pages above? Check when AD74413R is ready.
+
 
 ## Next Steps
 * [Quick Start](Quick-Start)
@@ -41,5 +44,5 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 * [BOM](../blob/master/FIX)
 * [Schematics](../blob/master/FIX)
 * [SEMADUC Product Brochure](../blob/master/FIX)
-* [User Manual - Will this exist or does this Wiki serve the purpose?](../blob/master/iCOMOX%20DA%20KIT%20V3.1%20User%20Manual_Nov19.pdf)
+* [User Manual - Will this exist or does this Wiki serve the purpose?](../blob/master/FIX)
 * [Datasheet](../blob/master/FIX)

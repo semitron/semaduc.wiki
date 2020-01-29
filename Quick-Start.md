@@ -42,7 +42,7 @@ Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!
 ![ADI COG](https://github.com/semitron/semaduc/blob/master/Images/Picture3.png)   
 **_Bild 1_**   
 
-! [ADI COG] ()  
+![ADI COG](https://github.com/semitron/semaduc/blob/master/Images/Picture4.png)  
 **_Bild 2_**  
 
 ! [ADI COG] ()  

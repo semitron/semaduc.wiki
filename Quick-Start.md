@@ -1,7 +1,7 @@
 # Wie startet man das Demo?  
 ## Die folgenden 11 Schritte führen Sie in das SEMADUC Entwicklungskit ein.  
 
-![ADI COG]()  
+![ADI COG](https://github.com/semitron/semaduc/blob/master/Images/Picture1.png)  
 1.Stecken Sie das ADI COG Click Shield auf das EV-COG-AD4050 Board.  
 
 ![ADI COG]()  

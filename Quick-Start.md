@@ -9,3 +9,16 @@
 
 ![ADI COG]()  
 3.Stecken Sie das RS485 isolator 2 Click auf den mikroBUS 2 Sockel.  
+
+![ADI COG]()   
+4.Verdrahten Sie die Click Boards wie auf den Bildern gezeigt:
+Anschluss A von AD-SDIO 2 Click > Anschluss Z von RS485 isolator 2 Click  
+GND von AD-SDIO 2 Click > GND von RS485 isolator 2 Click  
+Anschluss A von RS485 isolator 2 Click > Anschluss Z von RS485 isolator 2 Click  
+Anschluss B von RS485 isolator 2 Click > Anschluss Y von RS485 isolator 2 Click  
+
+! [ADI COG] ()  
+5.Verbinden Sie das EV–COG–AD4050 Board und den PC mit dem USB Typ B Kabel.  
+
+Hinweis: stellen Sie den Schalter auf ON und LED 1 und LED 2 leuchten.  
+

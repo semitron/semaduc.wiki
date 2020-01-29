@@ -18,7 +18,6 @@ Anschluss A von RS485 isolator 2 Click > Anschluss Z von RS485 isolator 2 Click
 Anschluss B von RS485 isolator 2 Click > Anschluss Y von RS485 isolator 2 Click  
 
 ! [ADI COG] ()  
-5.Verbinden Sie das EV–COG–AD4050 Board und den PC mit dem USB Typ B Kabel.  
-
+5.Verbinden Sie das EV–COG–AD4050 Board und den PC mit dem USB Typ B Kabel.    
 Hinweis: stellen Sie den Schalter auf ON und LED 1 und LED 2 leuchten.  
 

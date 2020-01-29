@@ -41,10 +41,13 @@ Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!
 
 ! [ADI COG] ()   
 **_Bild 1_**   
+
 ! [ADI COG] ()  
 **_Bild 2_**  
+
 ! [ADI COG] ()  
-**_Bild 3_**  
+**_Bild 3_**   
+ 
 
 
 

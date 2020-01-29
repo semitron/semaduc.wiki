@@ -45,7 +45,7 @@ Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!
 ![ADI COG](https://github.com/semitron/semaduc/blob/master/Images/Picture4.png)  
 **_Bild 2_**  
 
-! [ADI COG] ()  
+![ADI COG](https://github.com/semitron/semaduc/blob/master/Images/Picture5.png)  
 **_Bild 3_**   
  
 

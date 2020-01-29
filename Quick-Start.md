@@ -37,7 +37,11 @@ mit dem richtigen seriellen Port her (Bild 2)
 10.Klicken Sie auf Send oder drücken Sie Enter, um Ihre Nachricht zu senden.  
 
 11.Die MCU gibt Ihre gesendete Nachricht im Feld hinter RX: wieder, und zeichnet einen Grafen der vom AD-SDIO 2 Click aufgenommenen Signale (Bild 3)  
-Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!  
+Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!    
+
+! [ADI COG] ()   
+**Bild 1  
+
 
 
 

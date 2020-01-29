@@ -30,7 +30,7 @@ die Firmware neu zu starten.
 
 8.Öffnen Sie die SEMADUC App für den PC
 (Bild 1) und stellen Sie die Verbindung
-mit dem richtigen seriellen Port her (Bild 2)  
+mit dem richtigen seriellen Port her (Bild 2)   
 
 9.Tippen Sie den zu sendenden Text in das Feld hinter TX:   
 

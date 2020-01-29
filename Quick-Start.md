@@ -40,7 +40,11 @@ mit dem richtigen seriellen Port her (Bild 2)
 Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!    
 
 ! [ADI COG] ()   
-**Bild 1  
+**_Bild 1_**   
+! [ADI COG] ()  
+**_Bild 2_**  
+! [ADI COG] ()  
+**_Bild 3_**  
 
 
 

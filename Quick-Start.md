@@ -25,4 +25,24 @@ Hinweis: stellen Sie den Schalter auf ON und LED 1 und LED 2 leuchten.
 6.Eventuell müssen Sie die EV-COG-AD4050 Firmware aktualisieren:  
 ziehen Sie die Datei demo.bin auf das Laufwerk, das in Windows beim USB Anschluss erscheint.  
 
+7.Drücken Sie die Taste RST, um das Board und  
+die Firmware neu zu starten.   
+
+8.Öffnen Sie die SEMADUC App für den PC
+(Bild 1) und stellen Sie die Verbindung
+mit dem richtigen seriellen Port her (Bild 2)  
+
+9.Tippen Sie den zu sendenden Text in das Feld hinter TX:   
+
+10.Klicken Sie auf Send oder drücken Sie Enter, um Ihre Nachricht zu senden.  
+
+11.Die MCU gibt Ihre gesendete Nachricht im Feld hinter RX: wieder, und zeichnet einen Grafen der vom AD-SDIO 2 Click aufgenommenen Signale (Bild 3)  
+Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!  
+
+
+
+
+
+
+
 

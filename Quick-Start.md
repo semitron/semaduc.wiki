@@ -39,7 +39,7 @@ mit dem richtigen seriellen Port her (Bild 2)
 11.Die MCU gibt Ihre gesendete Nachricht im Feld hinter RX: wieder, und zeichnet einen Grafen der vom AD-SDIO 2 Click aufgenommenen Signale (Bild 3)  
 Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!    
 
-! [ADI COG] ()   
+![ADI COG](https://github.com/semitron/semaduc/blob/master/Images/Picture3.png)   
 **_Bild 1_**   
 
 ! [ADI COG] ()  

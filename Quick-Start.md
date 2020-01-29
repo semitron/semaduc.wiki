@@ -17,7 +17,7 @@ GND von AD-SDIO 2 Click > GND von RS485 isolator 2 Click
 Anschluss A von RS485 isolator 2 Click > Anschluss Z von RS485 isolator 2 Click  
 Anschluss B von RS485 isolator 2 Click > Anschluss Y von RS485 isolator 2 Click  
 
-! [ADI COG] (https://github.com/semitron/semaduc/blob/master/Images/Picture1.png)  
+![ADI COG](https://github.com/semitron/semaduc/blob/master/Images/Picture1.png)  
 5.Verbinden Sie das EV–COG–AD4050 Board und den PC mit dem USB Typ B Kabel.  
   
 Hinweis: stellen Sie den Schalter auf ON und LED 1 und LED 2 leuchten.  

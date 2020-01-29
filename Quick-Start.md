@@ -22,3 +22,7 @@ Anschluss B von RS485 isolator 2 Click > Anschluss Y von RS485 isolator 2 Click
   
 Hinweis: stellen Sie den Schalter auf ON und LED 1 und LED 2 leuchten.  
 
+6.Eventuell müssen Sie die EV-COG-AD4050 Firmware aktualisieren:  
+ziehen Sie die Datei demo.bin auf das Laufwerk, das in Windows beim USB Anschluss erscheint.  
+
+

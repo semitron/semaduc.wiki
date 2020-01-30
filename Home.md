@@ -18,7 +18,7 @@ software configurable input/output
 (Based on ADI part #: AD74413R)
 
 ### EV-COG-AD4050LZ  
-On-board ultra-low-power ARM® Cortex®-M4F MCU, accelerometer and temperature supports multiple power options.  
+<p>On-board ultra-low-power ARM<sup>®</sup> Cortex<sup>®</sup>-M4F MCU, accelerometer and temperature supports multiple power options.</p>
 
 ![EV-COG-AD4050LZ](https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ%20Base%20Board.png)  
 

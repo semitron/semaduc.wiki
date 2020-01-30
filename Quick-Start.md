@@ -46,13 +46,15 @@ mit dem richtigen seriellen Port her (Bild 2)
 Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!    
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture3.png" alt="cute1" title="ADI COG" width="250" height="auto"></p> 
-**_Bild 1_**   
+**_Bild 1_**     
+<p> &nbsp; </p>
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture4.png" alt="cute1" title="ADI COG" width="250" height="auto"></p> 
-**_Bild 2_**  
+**_Bild 2_**    
+<p> &nbsp; </p>
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture5.png" alt="cute1" title="ADI COG" width="250" height="auto"></p> 
-**_Bild 3_**   
+**_Bild 3_**    
  
 
 

@@ -54,7 +54,7 @@ Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!
 <p> &nbsp; </p>
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture5.png" alt="cute1" title="ADI COG" width="250" height="auto"></p> 
-**_Bild 3_**    
+**Bild 3**    
  
 
 

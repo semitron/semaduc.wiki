@@ -21,6 +21,8 @@ software configurable input/output
 ### EV-COG-AD4050LZ  
 On-board ultra-low-power ARM® Cortex®-M4F MCU, accelerometer and temperature supports multiple power options.  
 
+![EV-COG-AD4050LZ](https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ%20Base%20Board.png)  
+
 ### Block Diagram   
 
 Ultra-Low Power ARM Cortex-M4F MCU with Integrated Power Management   

@@ -23,7 +23,7 @@ Anschluss B von RS485 isolator 2 Click > Anschluss Y von RS485 isolator 2 Click
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture1.png" alt="cute1" title="ADI COG" width="250" height="auto"></p> 
 5.Verbinden Sie das EV–COG–AD4050 Board und den PC mit dem USB Typ B Kabel.   
-
+<p> &nbsp; </p>
 Hinweis: stellen Sie den Schalter auf ON und LED 1 und LED 2 leuchten.   
 <p> &nbsp; </p>
 

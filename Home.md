@@ -23,7 +23,7 @@ software configurable input/output
 ![EV-COG-AD4050LZ](https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ%20Base%20Board.png)  
 
 ### Block Diagram   
-![Block Diagram](https://github.com/semitron/semaduc/blob/master/Images/TBD.png)  
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>  
 
 Ultra-Low Power ARM Cortex-M4F MCU with Integrated Power Management   
   

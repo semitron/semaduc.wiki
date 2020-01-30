@@ -30,4 +30,25 @@ Interface board between the MCU board and up to two Click Boards™ via MikroBUS
 
 ### RS485 Isolator 2 Click   
 Robust 5 kV RMS Isolated RS-485/RS-422 transceiver with level 4 EMC and full ±42 V protection   
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>   
+
+**ADM2867EBRNZ-U3:** 5.7 kV RMS Full Duplex 25 Mbps Signal and Power Isolated RS-485 Transceiver with ±15 kV IEC ESD  
+5.7 kV rms isolated full duplex RS-485/RS-422 transceiver. Low radiated emissions integrated isolated dc-to-dc converter. Meets EN55022 Class B radiated emissions requirements on a 2-layer PCB.   
+
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>    
+### Block Diagram  
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>     
+
+## Features  
+* 5.7 kV rms isolated full duplex RS-485/RS-422 transceiver   
+* Low radiated emissions integrated isolated dc-to-dc converter  
+* Meets EN55022 Class B radiated emissions requirements on a 2-layer PCB  
+* High speed 25 Mbps data rate  
+* Flexible power supplies  
+  * VCC of 3 V to 5.5 V  
+  * VIO of 1.7 V to 5.5 V  
+  * VSEL pin to select VISO of 3.3 V (VCC > 3 V) or 5 V (VCC > 4.5 V)  
+* PROFIBUS compliant for 5 V VISO  
+* Wide −40°C to +105°C operating temperature range  
+* 28-lead fine pitch SOIC package (10.15 mm × 10.05 mm) with >8.0 mm creepage and clearance  
+

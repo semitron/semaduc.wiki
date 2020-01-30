@@ -27,3 +27,7 @@ The ADuCM4050 microcontroller unit (MCU) is an ultra low power integrated microc
 ### ADI COG CLICK SHIELD   
 Interface board between the MCU board and up to two Click Boards™ via MikroBUS™   
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>    
+
+### RS485 Isolator 2 Click   
+Robust 5 kV RMS Isolated RS-485/RS-422 transceiver with level 4 EMC and full ±42 V protection   
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>     

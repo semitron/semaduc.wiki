@@ -62,13 +62,14 @@ The AD74413R is a quad-channel software configurable input/output solution for b
 
 ### Block Diagram  
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>   
+
 ## Features   
-* Quad-channel software configurable input/output circuit  
-* Screw terminals tolerant to ±40 V dc  
-* Internal 16-bit, Σ-∆ ADC with optional 50 Hz and 60 Hz rejection  
-* 13-bit monotonic DACs  
-* HART-compatible  
-* Internal temperature sensor, ±5°C accuracy  
-* SPI-compatible  
-* Temperature range: −40°C to +105°C  
-* 64-lead LFCSP  
+* Quad-channel software configurable input/output circuit   
+* Screw terminals tolerant to ±40 V dc    
+* Internal 16-bit, Σ-∆ ADC with optional 50 Hz and 60 Hz rejection    
+* 13-bit monotonic DACs    
+* HART-compatible    
+* Internal temperature sensor, ±5°C accuracy    
+* SPI-compatible    
+* Temperature range: −40°C to +105°C    
+* 64-lead LFCSP    

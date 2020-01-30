@@ -1,5 +1,6 @@
 # Wie startet man das Demo?  
-## Die folgenden 11 Schritte führen Sie in das SEMADUC Entwicklungskit ein.  
+## Die folgenden 11 Schritte führen Sie in das SEMADUC Entwicklungskit ein.   
+ 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture1.png" alt="cute1" title="ADI COG" width="250" height="auto"></p> 
 1.Stecken Sie das ADI COG Click Shield auf das EV-COG-AD4050 Board.  
 <p> &nbsp; </p>
@@ -12,13 +13,14 @@
 3.Stecken Sie das RS485 isolator 2 Click auf den mikroBUS 2 Sockel.  
 <p> &nbsp; </p>
 
-
-![ADI COG](https://github.com/semitron/semaduc/blob/master/Images/Picture2.png)   
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture2.png" alt="cute1" title="ADI COG" width="250" height="auto"></p> 
 4.Verdrahten Sie die Click Boards wie auf den Bildern gezeigt:
 Anschluss A von AD-SDIO 2 Click > Anschluss Z von RS485 isolator 2 Click  
 GND von AD-SDIO 2 Click > GND von RS485 isolator 2 Click  
-Anschluss A von RS485 isolator 2 Click > Anschluss Z von RS485 isolator 2 Click  
-Anschluss B von RS485 isolator 2 Click > Anschluss Y von RS485 isolator 2 Click  
+Anschluss A von RS485 isolator 2 Click > Anschluss Z von RS485 isolator 2 Click   
+Anschluss B von RS485 isolator 2 Click > Anschluss Y von RS485 isolator 2 Click   
+<p> &nbsp; </p>
+
 
 ![ADI COG](https://github.com/semitron/semaduc/blob/master/Images/Picture1.png)  
 5.Verbinden Sie das EV–COG–AD4050 Board und den PC mit dem USB Typ B Kabel.  

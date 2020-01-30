@@ -15,4 +15,6 @@ The ADuCM4050 microcontroller unit (MCU) is an ultra low power integrated microc
 ## Features:  
 
 * ARM Cortex-M4F processor at 52 MHz with FPU, MPU, ITM with SWD interface  
-* 
+* EEMBC ULPMark™-CP score (3 V): 189  
+* Peripherals:  
+  * Digital: 3 SPI interfaces to enable glueless interface to sensors, radios, and converters, 1 I2C and 2 UART peripheral interfaces  

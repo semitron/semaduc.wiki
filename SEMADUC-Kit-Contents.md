@@ -6,6 +6,6 @@
 ### Block Diagram   
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>  
 
-Ultra-Low Power ARM Cortex-M4F MCU with Integrated Power Management   
+**ADuCM4050:**Ultra-Low Power ARM Cortex-M4F MCU with Integrated Power Management   
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_BlockDiagramJan28.jpg" alt="Analog Devices" title="Analog Devices" width="250" height="auto"></p>  

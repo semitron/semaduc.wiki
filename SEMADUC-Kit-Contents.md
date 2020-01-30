@@ -26,3 +26,4 @@ The ADuCM4050 microcontroller unit (MCU) is an ultra low power integrated microc
 * Single-supply operation (connected to VBAT pins): 1.74 V to 3.6 V  
 ### ADI COG CLICK SHIELD   
 Interface board between the MCU board and up to two Click Boards™ via MikroBUS™   
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>    

@@ -12,4 +12,7 @@ The ADuCM4050 microcontroller unit (MCU) is an ultra low power integrated microc
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_BlockDiagramJan28.jpg" alt="Analog Devices" title="Analog Devices" width="250" height="auto"></p>    
 
-### Features:  
+## Features:  
+
+* ARM Cortex-M4F processor at 52 MHz with FPU, MPU, ITM with SWD interface  
+* 

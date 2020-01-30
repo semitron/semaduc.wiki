@@ -17,7 +17,6 @@ ADM2867E)
 software configurable input/output
 (Based on ADI part #: AD74413R)
 
-### Product Photo  
 ### EV-COG-AD4050LZ  
 On-board ultra-low-power ARM® Cortex®-M4F MCU, accelerometer and temperature supports multiple power options.  
 

@@ -24,6 +24,8 @@ On-board ultra-low-power ARM® Cortex®-M4F MCU, accelerometer and temperature s
 ### Block Diagram   
 
 Ultra-Low Power ARM Cortex-M4F MCU with Integrated Power Management   
+  
+![Analog Devices](https://github.com/semitron/semaduc/blob/master/Images/Semaduc_BlockDiagramJan28.jpg)  
 
 ### Further Details
 See [product brief](../blob/master/FIX) for a summary of product features and benefits.

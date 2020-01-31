@@ -35,7 +35,7 @@ Interface board between the MCU board and up to two Click Boards™ via MikroBUS
 ### Block Diagram   
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>  
 
-### RS485 Isolator 2 Click   
+### [RS485 Isolator 2 Click](https://www.mikroe.com/rs485-isolator-2-click?adtoken=48b980cc0840208867ff3317ac2fc531db4a1dd7&ad=mikromanage&id_employee=33)   
 Robust 5 kV RMS Isolated RS-485/RS-422 transceiver with level 4 EMC and full ±42 V protection   
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>   
 

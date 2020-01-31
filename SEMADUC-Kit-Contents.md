@@ -35,8 +35,9 @@ Interface board between the MCU board and up to two Click Boards™ via MikroBUS
 ### Block Diagram   
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>  
 
-### [RS485 Isolator 2 Click](https://www.mikroe.com/rs485-isolator-2-click?adtoken=48b980cc0840208867ff3317ac2fc531db4a1dd7&ad=mikromanage&id_employee=33)   
-Robust 5 kV RMS Isolated RS-485/RS-422 transceiver with level 4 EMC and full ±42 V protection   
+### RS485 Isolator 2 Click    
+RS485 Isolator 2 Click features ADM2867E a 5.7 kV rms signal and power isolated full duplex RS-485 transceiver from Analog Devices. The device also features cable invert pins, allowing the user to quickly correct reversed cable connection on A, B, Y, and Z bus pins while maintaining receiver full receiver fail-safe performance. This full duplex device allows for independent cable inversion of the driver and receiver for additional flexibility with high speed 25 Mbps data rate.  
+
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>   
 
 ### Block Diagram   

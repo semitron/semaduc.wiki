@@ -43,6 +43,5 @@ ANION: Do we want to link to Semitron or ADI pages above? Check when AD74413R is
 ## Reference documentation  
 * [BOM](../blob/master/FIX)
 * [Schematics](../blob/master/FIX)
+* [PCB Layout Files](../blob/master/FIX)
 * [SEMADUC Product Brochure](../blob/master/FIX)
-* [User Manual - Will this exist or does this Wiki serve the purpose?](../blob/master/FIX)
-* [Datasheet](../blob/master/FIX)

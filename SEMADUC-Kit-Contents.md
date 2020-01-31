@@ -1,12 +1,12 @@
-### EV-COG-AD4050LZ  
-<p>On-board ultra-low-power ARM<sup>®</sup> Cortex<sup>®</sup>-M4F MCU, accelerometer and temperature support multiple power options.</p>
+### EV-COG-AD4050LZ: Cog Development Board with the Ultra-low power ADuCM4050 MCU    
+<p>The Cog development system objective is to rapidly create a development/prototyping capability with a flexible microprocessor, sensor and application development environment. The EV-COG-AD4050 is a development platform for Analog Devices Ultra Low Power technology across ADI's MCU and RF transceiver portfolio. The board uses CrossCore Embedded Studio, an open source Eclipse based Interactive Development Environment (IDE).</p>  
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ%20Base%20Board.png" alt="EV-COG-AD4050LZ" title="EV-COG-AD4050LZ" width="340" height="auto"></p>   
 
 ### Block Diagram   
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>  
 
-**ADuCM4050:** Ultra-Low Power ARM Cortex-M4F MCU with Integrated Power Management   
+**ADuCM4050: Ultra-Low Power ARM Cortex-M4F MCU with Integrated Power Management**  
 
 The _ADuCM4050_ microcontroller unit (MCU) is an ultra low power integrated microcontroller system with integrated power management for processing, control, and connectivity. The MCU system is based on the ARM® Cortex®-M4F processor. The MCU also has a collection of digital peripherals, embedded static random access memory (SRAM) and embedded flash memory, and an analog subsystem that provides clocking, reset, and power management capabilities in addition to an analog-to-digital converter (ADC) subsystem.  
 
@@ -23,10 +23,16 @@ The _ADuCM4050_ microcontroller unit (MCU) is an ultra low power integrated micr
   * 512 kB of embedded flash memory with ECC  
   * 4 kB of cache memory to reduce active power  
   * 128 kB of configurable system SRAM with parity  
-* Single-supply operation (connected to VBAT pins): 1.74 V to 3.6 V  
+* Single-supply operation (connected to VBAT pins): 1.74 V to 3.6 V    
+
+**Block Diagram of the ADuCM4050**   
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>  
+
 ### ADI COG CLICK SHIELD   
 Interface board between the MCU board and up to two Click Boards™ via MikroBUS™   
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/lpcxpresso-click-shield-thickbox_default-3.jpg" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>    
+
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>  
 
 ### RS485 Isolator 2 Click   
 Robust 5 kV RMS Isolated RS-485/RS-422 transceiver with level 4 EMC and full ±42 V protection   

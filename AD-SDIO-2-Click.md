@@ -1,5 +1,5 @@
-# AD-SDIO 2 Click™   
-Quad-channel, universal analog and digital interface software configurable input/output   
+Quad-channel, universal analog and digital interface software configurable input/output  
+ 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>     
 
 ### Block Diagram  

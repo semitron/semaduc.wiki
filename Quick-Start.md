@@ -37,9 +37,11 @@
 1. Öffnen Sie die SEMADUC App für den PC (Bild 1) und stellen Sie die Verbindung mit dem richtigen seriellen Port her (Bild 2)  
     
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture3.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>  
+  
     **_Bild 1_**  
     
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture4.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>  
+  
     **_Bild 2_**  
 
 1. Tippen Sie den zu sendenden Text in das Feld hinter TX:   
@@ -50,4 +52,5 @@
     Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!  
 
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture5.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>  
+  
     **_Bild 3_**  

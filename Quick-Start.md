@@ -3,12 +3,12 @@
  
 1.Stecken Sie das ADI COG Click Shield auf das EV-COG-AD4050 Board.  
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture1.png" alt="cute1" title="ADI COG" width="250" height="auto"></p> 
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture1.png" alt="cute1" title="ADI COG" width="200" height="auto"></p> 
 
 <p> &nbsp; </p>
 
 2.Stecken Sie das AD-SDIO 2 Click auf den mikroBUS 1 Sockel.  
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture2.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>     
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture2.png" alt="cute1" title="ADI COG" width="200" height="auto"></p>     
 <p> &nbsp; </p>
 
  

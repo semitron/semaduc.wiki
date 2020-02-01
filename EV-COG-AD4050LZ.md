@@ -25,7 +25,7 @@ The _ADuCM4050_ microcontroller unit (MCU) is an ultra low power integrated micr
   * 128 kB of configurable system SRAM with parity  
 * Single-supply operation (connected to VBAT pins): 1.74 V to 3.6 V    
 
-### Block Diagram of the ADuCM4050  
+### Block Diagram  
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>  
 

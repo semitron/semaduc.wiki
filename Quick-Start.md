@@ -6,7 +6,7 @@
 <p> &nbsp; </p>
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture2.png" alt="cute1" title="ADI COG" width="250" height="auto"></p> 
-2.Stecken Sie das AD-SDIO 2 Click auf den mikroBUS 1 Sockel.    
+1.Stecken Sie das AD-SDIO 2 Click auf den mikroBUS 1 Sockel.    
 <p> &nbsp; </p>
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture1.png" alt="cute1" title="ADI COG" width="250" height="auto"></p> 

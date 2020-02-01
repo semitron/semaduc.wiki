@@ -13,7 +13,7 @@
 
  
 3.Stecken Sie das RS485 isolator 2 Click auf den mikroBUS 2 Sockel. 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture1.png" alt="cute1" title="ADI COG" width="250" height="auto"></p> 
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>  
 <p> &nbsp; </p>
 
 

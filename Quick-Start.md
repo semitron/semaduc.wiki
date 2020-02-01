@@ -10,7 +10,8 @@
 1. Stecken Sie das RS485 isolator 2 Click auf den mikroBUS 2 Sockel. 
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>  
 
-1. Verdrahten Sie die Click Boards wie auf den Bildern gezeigt:
+1. Verdrahten Sie die Click Boards wie auf den Bildern gezeigt:  
+
     Anschluss A von AD-SDIO 2 Click > Anschluss Z von RS485 isolator 2 Click  
     GND von AD-SDIO 2 Click > GND von RS485 isolator 2 Click  
     Anschluss A von RS485 isolator 2 Click > Anschluss Z von RS485 isolator 2 Click   
@@ -18,16 +19,18 @@
 
     Hinweis: Farbe der Drähte kann variieren.
    
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture1.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>  
  
-1. Verbinden Sie das EV–COG–AD4050 Board und den PC mit dem USB Typ B Kabel.   
-<p> &nbsp; </p>
-Hinweis: stellen Sie den Schalter auf ON und LED 1 und LED 2 leuchten.   
-<p> &nbsp; </p>
+1. Verbinden Sie das EV–COG–AD4050 Board und den PC mit dem USB Typ B Kabel.  
+    
+    Hinweis: stellen Sie den Schalter auf ON und LED 1 und LED 2 leuchten.   
+  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>
 
 
-6.Eventuell müssen Sie die EV-COG-AD4050 Firmware aktualisieren:  
-ziehen Sie die Datei demo.bin auf das Laufwerk, das in Windows beim USB Anschluss erscheint.  
+1. Eventuell müssen Sie die EV-COG-AD4050 Firmware aktualisieren:  
+      
+    ziehen Sie die Datei demo.bin auf das Laufwerk, das in Windows beim USB Anschluss erscheint.  
 
 7.Drücken Sie die Taste RST, um das Board und  
 die Firmware neu zu starten.   

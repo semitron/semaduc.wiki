@@ -1,4 +1,4 @@
-## EV-COG-AD4050LZ: COG Development Board with the Ultra-low power ADuCM4050 MCU    
+# EV-COG-AD4050LZ: COG Development Board with the Ultra-low power ADuCM4050 MCU    
 <p>The COG development system objective is to rapidly create a development/prototyping capability with a flexible microprocessor, sensor and application development environment. The EV-COG-AD4050 is a development platform for Analog Devices Ultra Low Power technology across ADI's MCU and RF transceiver portfolio. The board uses CrossCore Embedded Studio, an open source Eclipse based Interactive Development Environment (IDE).</p>  
 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ%20Base%20Board.png" alt="EV-COG-AD4050LZ" title="EV-COG-AD4050LZ" width="340" height="auto"></p>   

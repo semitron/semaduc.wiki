@@ -31,22 +31,23 @@
 1. Eventuell müssen Sie die EV-COG-AD4050 Firmware aktualisieren:  
       
     ziehen Sie die Datei demo.bin auf das Laufwerk, das in Windows beim USB Anschluss erscheint.  
+    
+1. Drücken Sie die Taste RST, um das Board und die Firmware neu zu starten.  
+    
+1. Öffnen Sie die SEMADUC App für den PC (Bild 1) und stellen Sie die Verbindung mit dem richtigen seriellen Port her (Bild 2)  
+    
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>  
+    
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>  
 
-7.Drücken Sie die Taste RST, um das Board und  
-die Firmware neu zu starten.   
+1. Tippen Sie den zu sendenden Text in das Feld hinter TX:   
 
-8.Öffnen Sie die SEMADUC App für den PC
-(Bild 1) und stellen Sie die Verbindung
-mit dem richtigen seriellen Port her (Bild 2)   
+1. Klicken Sie auf Send oder drücken Sie Enter, um Ihre Nachricht zu senden.  
 
-9.Tippen Sie den zu sendenden Text in das Feld hinter TX:   
+1. Die MCU gibt Ihre gesendete Nachricht im Feld hinter RX: wieder, und zeichnet einen Grafen der vom AD-SDIO 2 Click aufgenommenen Signale (Bild 3)  
+    Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!  
 
-10.Klicken Sie auf Send oder drücken Sie Enter, um Ihre Nachricht zu senden.  
-
-11.Die MCU gibt Ihre gesendete Nachricht im Feld hinter RX: wieder, und zeichnet einen Grafen der vom AD-SDIO 2 Click aufgenommenen Signale (Bild 3)  
-Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!    
-
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture3.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>   
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture3.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>   
 
 **_Bild 1_**     
 <p> &nbsp; </p>

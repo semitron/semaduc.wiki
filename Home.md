@@ -36,6 +36,7 @@ ANION: Do we want to link to Semitron or ADI pages above? Check when AD74413R is
 * [EV-COG-AD4050LZ](EV-COG-AD4050LZ)
 * [ADI-COG-CLICK-SHIELD](ADI-COG-CLICK-SHIELD)
 * [RS485-Isolator-2-Click](RS485-Isolator-2-Click)
+* [AD-SDIO-2-Click](AD-SDIO-2-Click)
 * [Connecting SEMADUC](Connecting-SEMADUC)
 * [Flash Programmer](Flash-Programmer)
 * [SEMADUC GUI](GUI)

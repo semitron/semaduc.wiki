@@ -5,9 +5,8 @@ The SEMADUC Kit is a modular prototyping and development platform which helps de
 ## SEMADUC Kit contents:
 * [EV-COG-AD4050LZ](https://github.com/semitron/semaduc/wiki/EV-COG-AD4050LZ): Ultra-low power
 ARM® Cortex®-M4F board
-* ADI COG CLICK SHIELD: Interface
-board between the MCU board and the
-Click Boards
+* [ADI COG CLICK SHIELD](https://github.com/semitron/semaduc/wiki/ADI-COG-CLICK-SHIELD): Interface
+board between the MCU board and the Click Boards  
 * [RS485 Isolator 2 Click](https://www.mikroe.com/rs485-isolator-click2_ANION_FIX): Robust 5
 kV RMS Isolated RS-485/RS-422
 Transceiver with Level 4 EMC and Full

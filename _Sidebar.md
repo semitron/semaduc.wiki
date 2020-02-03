@@ -1,7 +1,7 @@
 # My menu
 * [SEMADUC][SEMADUC]
   * [Quick Start](Quick-Start)
-  * [EV-COG-AD4050LZ](Ultra-low power ARM® Cortex®-M4F board)
+  * [EV-COG-AD4050LZ](https://github.com/semitron/semaduc/wiki/EV-COG-AD4050LZ)
   * [Connecting SEMADUC](Connecting-SEMADUC)
   * [Flash Programmer](Flash-Programmer)
   * [SEMADUC GUI](Gui)

@@ -3,7 +3,7 @@
 The SEMADUC Kit is a modular prototyping and development platform which helps designers quickly build a signal chain that is ideal for their application needs. By adopting the standard MikroBUS™ and Mikroe Click Boards™ form-factor and ecosystem, the kit can be expanded by selecting from among hundreds of Click Boards™ covering sensing, wireless or wired communication, power and many more technologies.
 
 ## SEMADUC Kit contents:
-* [EV-COG-AD4050LZ](https://wiki.analog.com/resources/eval/user-guides/ev-cog-ad4050lz): Ultra-low power
+* [EV-COG-AD4050LZ](https://github.com/semitron/semaduc/wiki/EV-COG-AD4050LZ): Ultra-low power
 ARM® Cortex®-M4F board
 * ADI COG CLICK SHIELD: Interface
 board between the MCU board and the

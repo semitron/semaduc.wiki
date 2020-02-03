@@ -33,7 +33,8 @@ ANION: Do we want to link to Semitron or ADI pages above? Check when AD74413R is
 
 ## Next Steps
 * [Quick Start](Quick-Start)
-* [EV-COG-AD4050LZ](EV-COG-AD4050LZ)  
+* [EV-COG-AD4050LZ](EV-COG-AD4050LZ)
+* [ADI-COG-CLICK-SHIELD](ADI-COG-CLICK-SHIELD) 
 * [Connecting SEMADUC](Connecting-SEMADUC)
 * [Flash Programmer](Flash-Programmer)
 * [SEMADUC GUI](GUI)

@@ -3,6 +3,7 @@
   * [Quick Start](Quick-Start)
   * [EV-COG-AD4050LZ](https://github.com/semitron/semaduc/wiki/EV-COG-AD4050LZ)
   * [ADI COG CLICK SHIELD](https://github.com/semitron/semaduc/wiki/ADI-COG-CLICK-SHIELD)
+  * [RS485 Isolator 2 Click]()
   * [Connecting SEMADUC](Connecting-SEMADUC)
   * [Flash Programmer](Flash-Programmer)
   * [SEMADUC GUI](Gui)

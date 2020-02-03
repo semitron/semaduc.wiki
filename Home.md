@@ -12,7 +12,7 @@ kV RMS Isolated RS-485/RS-422
 Transceiver with Level 4 EMC and Full
 ±42 V Protection (based on ADI part:
 ADM2867E)
-* AD-SDIO 2 Click: Quad-channel,
+* [AD-SDIO 2 Click](https://github.com/semitron/semaduc/wiki/AD-SDIO-2-Click): Quad-channel,
 software configurable input/output
 (Based on ADI part #: AD74413R)
 

@@ -34,7 +34,7 @@ ANION: Do we want to link to Semitron or ADI pages above? Check when AD74413R is
 
 ## Next Steps
 * [Quick Start](Quick-Start)  
-* [Connecting SEMADUC](Connecting-SEMADUC)
+* [EV-COG-AD4050LZ](Ultra-low power ARM® Cortex®-M4F boardConnecting-SEMADUC)
 * [Connecting SEMADUC](Connecting-SEMADUC)
 * [Flash Programmer](Flash-Programmer)
 * [SEMADUC GUI](GUI)

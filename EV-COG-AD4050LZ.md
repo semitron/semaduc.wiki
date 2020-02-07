@@ -10,7 +10,7 @@
 
 The _ADuCM4050_ microcontroller unit (MCU) is an ultra low power integrated microcontroller system with integrated power management for processing, control, and connectivity. The MCU system is based on the ARM® Cortex®-M4F processor. The MCU also has a collection of digital peripherals, embedded static random access memory (SRAM) and embedded flash memory, and an analog subsystem that provides clocking, reset, and power management capabilities in addition to an analog-to-digital converter (ADC) subsystem.  
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_BlockDiagramJan28.jpg" alt="Analog Devices" title="Analog Devices" width="250" height="auto"></p>    
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADuCM4050-CB-72-3.png" alt="ADuCM4050-CB" title="ADuCM4050-CB" width="250" height="auto"></p>    
 
 ### Features  
 
@@ -27,5 +27,5 @@ The _ADuCM4050_ microcontroller unit (MCU) is an ultra low power integrated micr
 
 ### Block Diagram  
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>  
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADuCM4050-fbl.png" alt="ADuCM4050-CB Block Diagram" title="ADuCM4050-CB Block Diagram" width="350"></p>  
 

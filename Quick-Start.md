@@ -19,13 +19,13 @@
 
     _Note: The color of the wires may vary._  
    
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD%20SDIO%20Board4.JPG" alt="AD20SDIO" title="AD20SDIO" width="300"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD%20SDIO%20Board4.JPG" alt="AD20SDIO" title="AD20SDIO" width="350"></p>  
  
 1. Connect EV–COG–AD4050 board to PC using USB Type B cable.    
     
     _Note: Turn the switch ON and the LED 1 and LED 2 will illuminate._   
   
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050%20BOARD5.JPG" title="AD4050" width="250"></p>
 
 
 1. EV-COG-AD4050 board ﬁrmware may be updated by dragging the demo.bin ﬁle to the drive that appears in Windows when USB is connected.    

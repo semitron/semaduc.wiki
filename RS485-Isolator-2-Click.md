@@ -1,6 +1,6 @@
 RS485 Isolator 2 Click features ADM2867E a 5.7 kV rms signal and power isolated full duplex RS-485 transceiver from Analog Devices. The device also features cable invert pins, allowing the user to quickly correct reversed cable connection on A, B, Y, and Z bus pins while maintaining receiver full receiver fail-safe performance. This full duplex device allows for independent cable inversion of the driver and receiver for additional flexibility with high speed 25 Mbps data rate.  
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>   
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/rs485-isolator-2-click.jpg" alt="RS485 Isolator 2" title="RS485 Isolator 2" width="300" height="auto"></p>   
 
 ### Block Diagram   
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>    

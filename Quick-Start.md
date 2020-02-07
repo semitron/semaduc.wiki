@@ -3,7 +3,7 @@
  
 1. Connect ADI COG Click Shield to EV-COG-AD4050 board.    
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20CLICK%20SHIELD%20BOARD1.JPG" alt="ADI COG" title="ADI COG" width="200"></p>   
-    [ADI COG](https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20CLICK%20SHIELD%20BOARD1.JPG)    
+    [ADI COG][https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20CLICK%20SHIELD%20BOARD1.JPG]   
 
 1. Connect AD-SDIO 2 click to mikroBUS 1.     
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture2.png" alt="cute1" title="ADI COG" width="200"></p>     

@@ -4,24 +4,24 @@
 1. Connect ADI COG Click Shield to EV-COG-AD4050 board.    
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture1.png" alt="cute1" title="ADI COG" width="200"></p>  
 
-1. Stecken Sie das AD-SDIO 2 Click auf den mikroBUS 1 Sockel.  
+1. Connect AD-SDIO 2 click to mikroBUS 1.     
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture2.png" alt="cute1" title="ADI COG" width="200"></p>     
  
-1. Stecken Sie das RS485 isolator 2 Click auf den mikroBUS 2 Sockel. 
+1. Connect RS485 isolator 2 click to mikroBUS 2.   
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>  
 
-1. Verdrahten Sie die Click Boards wie auf den Bildern gezeigt:  
+1. Connect click boards with wires as the picture shows:    
 
-    Anschluss A von AD-SDIO 2 Click > Anschluss Z von RS485 isolator 2 Click  
-    GND von AD-SDIO 2 Click > GND von RS485 isolator 2 Click  
-    Anschluss A von RS485 isolator 2 Click > Anschluss Z von RS485 isolator 2 Click   
-    Anschluss B von RS485 isolator 2 Click > Anschluss Y von RS485 isolator 2 Click  
+    A connector on AD-SDIO 2 click > Z  connector on RS485 isolator 2 click    
+    GND on AD-SDIO 2 click > GND on RS485 isolator 2 click    
+    A connector on RS485 isolator 2 click > Z connector on RS485 isolator 2 click     
+    B connector on RS485 isolator 2 click > Y connector on RS485 isolator 2 click    
 
-    Hinweis: Farbe der Drähte kann variieren.
+    Note: The color of the wires may vary.  
    
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>  
  
-1. Verbinden Sie das EV–COG–AD4050 Board und den PC mit dem USB Typ B Kabel.  
+1. Connect EV–COG–AD4050 board to PC using USB Type B cable.    
     
     Hinweis: stellen Sie den Schalter auf ON und LED 1 und LED 2 leuchten.   
   

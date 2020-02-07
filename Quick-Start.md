@@ -28,19 +28,17 @@
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050%20BOARD5.JPG" title="AD4050" width="250"></p>
 
 
-1. EV-COG-AD4050 board ﬁrmware may be updated by dragging the demo.bin ﬁle to the drive that appears in Windows when USB is connected.    
+1. EV-COG-AD4050 board ﬁrmware may be updated by dragging the demo.bin ﬁle to the drive that appears in Windows when USB is connected.          
       
-    ziehen Sie die Datei demo.bin auf das Laufwerk, das in Windows beim USB Anschluss erscheint.  
-    
 1. Press RST button to restart the board and start ﬁrmware.      
     
 1. Open Semaduc application for PC (Figure 1) and connect to an appropriate serial port (Figure 2)   
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture3.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Figure1.JPG" alt="Figure1" title="ADI COG" width="250" height="auto"></p>  
   
     **_Figure 1_**  
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture4.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Figure2.JPG" alt="Figure2" title="ADI COG" width="250" height="auto"></p>  
   
     **_Figure 2_**  
 
@@ -51,6 +49,6 @@
 1. MCU should return the message you have sent in the RX: ﬁeld, and plot a message sampled from the AD-SDIO 2 click (Figure 3)     
     Now you can send text to verify your demo!   
 
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture5.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Figure3.JPG" alt="Figure3" title="ADI COG" width="250" height="auto"></p>  
   
     **_Figure 3_**  

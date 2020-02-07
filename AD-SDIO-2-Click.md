@@ -1,9 +1,9 @@
 Quad-channel, universal analog and digital interface software configurable input/output  
  
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD-SDIO%202_Click_Shield.JPG" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>     
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD-SDIO%202_Click_Shield.JPG" alt="AD-SDIO-2 Click Shield" title="Block Diagram" width="250" height="auto"></p>     
 
 ### Block Diagram  
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>     
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="TBD" width="250" height="auto"></p>     
  
 ## AD74413R: Quad-Channel, Software Configurable Input and Output  
 

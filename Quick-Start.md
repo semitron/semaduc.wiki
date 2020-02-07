@@ -2,13 +2,13 @@
 ## Through these 11 steps you will learn how to use the Semaduc Development Kit.   
  
 1. Connect ADI COG Click Shield to EV-COG-AD4050 board.    
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20CLICK%20SHIELD%20BOARD1.JPG" alt="ADI COG" title="ADI COG" width="250"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI_COG_Click%20_Shield_to_EV-COG-AD4050.JPG" alt="ADI COG" title="ADI COG" width="250"></p>  
    
 1. Connect AD-SDIO 2 click to mikroBUS 1.     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050%20BOARD5.JPG" alt="AD-SDIO" title="ADI COG" width="250"></p>     
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD-SDIO%202Click_to_MicroBus1.JPG" alt="AD-SDIO" title="ADI COG" width="250"></p>     
  
 1. Connect RS485 isolator 2 click to mikroBUS 2.   
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485%20isolator2%20click3.JPG" alt="RS485 isolator2" title="RS485 isolator2" width="250"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485%20isolator2%20click_to_MicroBus2.JPG" alt="RS485 isolator2" title="RS485 isolator2" width="250"></p>  
 
 1. Connect click boards with wires as the picture shows:    
 
@@ -19,13 +19,13 @@
 
     _Note: The color of the wires may vary._  
    
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD%20SDIO%20Board4.JPG" alt="AD20SDIO" title="AD20SDIO" width="350"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Click_Board_Connection.JPG" alt="AD20SDIO" title="AD20SDIO" width="350"></p>  
  
 1. Connect EV–COG–AD4050 board to PC using USB Type B cable.    
     
     _Note: Turn the switch ON and the LED 1 and LED 2 will illuminate._   
   
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050%20BOARD5.JPG" title="AD4050" width="250"></p>
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV%E2%80%93COG%E2%80%93AD4050-board_to_PC.JPG" title="AD4050" width="250"></p>
 
 
 1. EV-COG-AD4050 board ﬁrmware may be updated by dragging the demo.bin ﬁle to the drive that appears in Windows when USB is connected.          
@@ -34,11 +34,11 @@
     
 1. Open Semaduc application for PC (Figure 1) and connect to an appropriate serial port (Figure 2)   
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Figure1.JPG" alt="Figure1" title="ADI COG" width="250" height="auto"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="Figure1" title="ADI COG" width="250" height="auto"></p>  
   
     **_Figure 1_**  
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Figure2.JPG" alt="Figure2" title="ADI COG" width="250" height="auto"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Serial_Port_Connection.JPG" alt="Figure2" title="ADI COG" width="250" height="auto"></p>  
   
     **_Figure 2_**  
 
@@ -49,6 +49,6 @@
 1. MCU should return the message you have sent in the RX: ﬁeld, and plot a message sampled from the AD-SDIO 2 click (Figure 3)     
     Now you can send text to verify your demo!   
 
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Figure3.JPG" alt="Figure3" title="ADI COG" width="250" height="auto"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="Figure3" title="ADI COG" width="250" height="auto"></p>  
   
     **_Figure 3_**  

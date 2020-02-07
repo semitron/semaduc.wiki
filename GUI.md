@@ -11,4 +11,4 @@ The RS485 TX port is also connected to its RX port. This data is received by the
 
 <img src="https://github.com/semitron/semaduc/blob/master/Images/GUI_message.png" alt="ADI COG" title="ADI COG" width="600">
 
-By looking at an ASCII table, you can verify the correct bit states of the message, and experiment with different messages to confirm functionality. The GUI is simple starting point which illustrates the ability to communicate with the SEMADUC kit. You can create your own PC application and also modify the EV-COG_AD4050 to further extend the functionality, support other on board peripherals, or communicate with additional Click boards.
+By looking at an ASCII table, you can verify the correct bit states of the message, and experiment with different messages to confirm functionality. The GUI is a starting point which illustrates the ability to communicate with the SEMADUC kit. You can create your own PC application and also modify the EV-COG_AD4050 to further extend the functionality, support other on board peripherals, or communicate with additional Click boards.

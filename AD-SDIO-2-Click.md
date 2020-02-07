@@ -10,7 +10,7 @@ Quad-channel, universal analog and digital interface software configurable input
 The AD74413R is a quad-channel software configurable input/output solution for building and process control applications. The AD74413R contains functionality for analog output, analog input, digital input, resistance temperature detector (RTD), and thermocouple measurements integrated into a single chip solution with a serial peripheral interface (SPI).  
 
 ### Block Diagram  
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD74413R-FBL.png" alt="AD74413R-FBL" title="AD74413R-FBL" width="250" height="auto"></p>   
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD74413R-FBL.png" alt="AD74413R-FBL" title="AD74413R-FBL" width="350" ></p>   
 
 ### Features   
 * Quad-channel software configurable input/output circuit   

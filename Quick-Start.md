@@ -17,13 +17,13 @@
     A connector on RS485 isolator 2 click > Z connector on RS485 isolator 2 click     
     B connector on RS485 isolator 2 click > Y connector on RS485 isolator 2 click    
 
-    Note: The color of the wires may vary.  
+    _Note: The color of the wires may vary._  
    
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>  
  
 1. Connect EV–COG–AD4050 board to PC using USB Type B cable.    
     
-    Hinweis: stellen Sie den Schalter auf ON und LED 1 und LED 2 leuchten.   
+    _Note: Turn the switch ON and the LED 1 and LED 2 will illuminate._   
   
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>
 

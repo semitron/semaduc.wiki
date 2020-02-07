@@ -5,7 +5,7 @@
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20CLICK%20SHIELD%20BOARD1.JPG" alt="ADI COG" title="ADI COG" width="250"></p>  
    
 1. Connect AD-SDIO 2 click to mikroBUS 1.     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20CLICK%20SHIELD%20BOARD1.JPG" alt="AD-SDIO" title="ADI COG" width="250"></p>     
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050%20BOARD5.JPG" alt="AD-SDIO" title="ADI COG" width="250"></p>     
  
 1. Connect RS485 isolator 2 click to mikroBUS 2.   
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485%20isolator2%20click3.JPG" alt="RS485 isolator2" title="RS485 isolator2" width="250"></p>  

@@ -28,28 +28,28 @@
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>
 
 
-1. Eventuell müssen Sie die EV-COG-AD4050 Firmware aktualisieren:  
+1. EV-COG-AD4050 board ﬁrmware may be updated by dragging the demo.bin ﬁle to the drive that appears in Windows when USB is connected.    
       
     ziehen Sie die Datei demo.bin auf das Laufwerk, das in Windows beim USB Anschluss erscheint.  
     
-1. Drücken Sie die Taste RST, um das Board und die Firmware neu zu starten.  
+1. Press RST button to restart the board and start ﬁrmware.      
     
-1. Öffnen Sie die SEMADUC App für den PC (Bild 1) und stellen Sie die Verbindung mit dem richtigen seriellen Port her (Bild 2)  
+1. Open Semaduc application for PC (Figure 1) and connect to an appropriate serial port (Figure 2)   
     
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture3.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>  
   
-    **_Bild 1_**  
+    **_Figure 1_**  
     
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture4.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>  
   
-    **_Bild 2_**  
+    **_Figure 2_**  
 
-1. Tippen Sie den zu sendenden Text in das Feld hinter TX:   
+1. Type text to send in the TX: ﬁeld      
 
-1. Klicken Sie auf Send oder drücken Sie Enter, um Ihre Nachricht zu senden.  
+1. Click send or hit enter to send your message.     
 
-1. Die MCU gibt Ihre gesendete Nachricht im Feld hinter RX: wieder, und zeichnet einen Grafen der vom AD-SDIO 2 Click aufgenommenen Signale (Bild 3)  
-    Jetzt können Sie weitere Texte senden, um das Demo zu verifizieren!  
+1. MCU should return the message you have sent in the RX: ﬁeld, and plot a message sampled from the AD-SDIO 2 click (Figure 3)     
+    Now you can send text to verify your demo!   
 
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Picture5.png" alt="cute1" title="ADI COG" width="250" height="auto"></p>  
   

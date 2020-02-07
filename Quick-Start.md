@@ -8,7 +8,7 @@
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD-SDIO%20BOARD2.JPG" alt="AD-SDIO" title="ADI COG" width="200"></p>     
  
 1. Connect RS485 isolator 2 click to mikroBUS 2.   
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485%20isolator2%20click3.JPG" alt="Block Diagram" title="Block Diagram" width="250"></p>  
 
 1. Connect click boards with wires as the picture shows:    
 

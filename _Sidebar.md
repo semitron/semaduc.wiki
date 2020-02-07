@@ -6,7 +6,7 @@
   * [RS485 Isolator 2 Click](RS485-Isolator-2-Click)
   * [AD-SDIO 2 Click](AD-SDIO-2-Click)
   * [Connecting SEMADUC](Connecting-SEMADUC)
-  * [SEMADUC Embedded Software](Embedded)
+  * [SEMADUC Embedded Software](SEMADUC-Embedded-Software)
   * [SEMADUC GUI](Gui)
   * [Troubleshooting](Troubleshooting)
   * [Appendix](Appendix-A)  

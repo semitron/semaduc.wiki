@@ -7,6 +7,8 @@ Once the GUI is running, you must first select the correct COM port from the "Po
 
 You can type a short message into the "TX" edit box. This message is sent to the EV-COG_AD4050 board via the USB connection. The ADuCM4050 microcontroller then sends this data across the MikroBUS™ via the ADI COG CLICK SHIELD to the RS485 Isolator 2 Click board. This ASCII message is transmitted on the RS485 line which is connected to an analog input of the AD-SDIO 2 Click board. This data is then sampled, digitized, and transmitted across the MikroBUS™ via the ADI COG CLICK SHIELD back to the ADuCM4050 microcontroller on the EV-COG-AD4050 board. The digital samples are then transmitted from EV-COG_AD4050 board to the GUI application via the USB connection, and then displayed in the GUI window as shown below. This image shows the high and low values of the signal, verifying the RS485 and ADC functionality of the two Click boards.
 
+The RS485 TX port is also connected to its RX port. This data is received by the processor and transmitted to the PC via the USB connection. This message reception is verified by looking at the message in the "RX" edit box in the GUI.
+
 <img src="https://github.com/semitron/semaduc/blob/master/Images/GUI_message.png" alt="ADI COG" title="ADI COG" width="600">
 
 By looking at an ASCII table, you can verify the correct bit states of the message, and experiment with different messages to confirm functionality. The GUI is simple starting point which illustrates the ability to communicate with the SEMADUC kit. You can create your own PC application and also modify the EV-COG_AD4050 to further extend the functionality, support other on board peripherals, or communicate with additional Click boards.

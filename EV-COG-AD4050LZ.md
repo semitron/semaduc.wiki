@@ -27,5 +27,5 @@ The _ADuCM4050_ microcontroller unit (MCU) is an ultra low power integrated micr
 
 ### Block Diagram  
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADuCM4050-fbl.png" alt="ADuCM4050-CB Block Diagram" title="ADuCM4050-CB Block Diagram" width="350"></p>  
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADuCM4050-fbl.png" alt="ADuCM4050-CB Block Diagram" title="ADuCM4050-CB Block Diagram" width="450"></p>  
 

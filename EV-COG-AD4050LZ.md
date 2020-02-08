@@ -1,16 +1,16 @@
 # EV-COG-AD4050LZ: COG Development Board with the Ultra-low power ADuCM4050 MCU    
 <p>The COG development system objective is to rapidly create a development/prototyping capability with a flexible microprocessor, sensor and application development environment. The EV-COG-AD4050 is a development platform for Analog Devices Ultra Low Power technology across ADI's MCU and RF transceiver portfolio. The board uses CrossCore Embedded Studio, an open source Eclipse based Interactive Development Environment (IDE).</p>  
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ%20Base%20Board.png" alt="EV-COG-AD4050LZ" title="EV-COG-AD4050LZ" width="340" height="auto"></p>   
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ%20Base%20Board.png" alt="EV-COG-AD4050LZ" width="340" height="auto"></p>   
 
 ### Block Diagram   
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" title="Block Diagram" width="250" height="auto"></p>  
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/TBD.png" alt="Block Diagram" width="250" height="auto"></p>  
 
 ## ADuCM4050: Ultra-Low Power ARM Cortex-M4F MCU with Integrated Power Management
 
 The _ADuCM4050_ microcontroller unit (MCU) is an ultra low power integrated microcontroller system with integrated power management for processing, control, and connectivity. The MCU system is based on the ARM® Cortex®-M4F processor. The MCU also has a collection of digital peripherals, embedded static random access memory (SRAM) and embedded flash memory, and an analog subsystem that provides clocking, reset, and power management capabilities in addition to an analog-to-digital converter (ADC) subsystem.  
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADuCM4050-CB-72-3.png" alt="ADuCM4050-CB" title="ADuCM4050-CB" width="250" height="auto"></p>    
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADuCM4050-CB-72-3.png" alt="ADuCM4050-CB" width="250" height="auto"></p>    
 
 ### Features  
 
@@ -27,5 +27,5 @@ The _ADuCM4050_ microcontroller unit (MCU) is an ultra low power integrated micr
 
 ### Block Diagram  
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADuCM4050-fbl.png" alt="ADuCM4050-CB Block Diagram" title="ADuCM4050-CB Block Diagram" width="550"></p>  
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADuCM4050-fbl.png" alt="ADuCM4050-CB Block Diagram" width="550"></p>  
 

@@ -19,7 +19,6 @@ software configurable input/output
 ### Product Image  
 
 ### Block Diagram   
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_BlockDiagramFeb08-01.png" alt="Block Diagram" width="600"></p>   
 
 ### Further Details
 See [product brief](../blob/master/FIX) for a summary of product features and benefits.

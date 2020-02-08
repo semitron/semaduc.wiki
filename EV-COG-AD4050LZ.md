@@ -9,7 +9,7 @@
 ### The COG IoT development kit is modular in nature and comprises of:  
 * An MCU COG (such as the EV-COG-AD4050LZ) which has an on-board debugger and test-points for monitoring energy consumption.  
 * An optional connectivity COG (such as the EV-COG-BLEINTP1Z) which offers BTLE, LPWAN or WiFi connectivity options.  
-* An optional application specific add-on board (Gear) which might have an optimized sensor signal chain, specific to the use-case. For example - an add-on board targeted at smart agriculture use-cases might have Light, Temperature and Humidity Sensors. For initial prototyping, a specialized Gear is available which provides access to Arduino and PMOD connectors in addition to debug connectors - see EV-GEAR-EXPANDER1Z.   
+* An optional application specific add-on board (Gear) which might have an optimized sensor signal chain, specific to the use-case. For example - an add-on board targeted at smart agriculture use-cases might have Light, Temperature and Humidity Sensors. For initial prototyping, a specialized Gear is available which provides access to Arduino and PMOD connectors in addition to debug connectors.     
 
 
 ## ADuCM4050: Ultra-Low Power ARM Cortex-M4F MCU with Integrated Power Management

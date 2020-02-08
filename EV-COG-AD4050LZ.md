@@ -4,7 +4,7 @@
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ%20Base%20Board.png" alt="EV-COG-AD4050LZ" width="340"></p>   
 
 ### Block Diagram   
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ_Blockdiagram.png" alt="EV-COG-AD4050LZ" width="450"></p>  
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ_Blockdiagram.png" alt="EV-COG-AD4050LZ" width="500"></p>  
 
 ## ADuCM4050: Ultra-Low Power ARM Cortex-M4F MCU with Integrated Power Management
 

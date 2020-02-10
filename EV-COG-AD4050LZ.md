@@ -4,7 +4,7 @@ The _EV-COG-AD4050LZ_ is a modular Internet of Things (IoT) development platform
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ%20Base%20Board.png" alt="EV-COG-AD4050LZ" width="340"></p>   
 
 ### Block Diagram   
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ_Blockdiagram.png" alt="EV-COG-AD4050LZ" width="500"></p>  
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050LZ_Blockdiagram.png" alt="EV-COG-AD4050LZ" width="600"></p>  
 
 ### The COG IoT development kit is modular in nature and comprises of:  
 * An MCU COG (such as the EV-COG-AD4050LZ) which has an on-board debugger and test-points for monitoring energy consumption.  

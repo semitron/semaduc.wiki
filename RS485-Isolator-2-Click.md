@@ -9,7 +9,7 @@ RS485 Isolator 2 Click features ADM2867E a 5.7 kV rms signal and power isolated 
  
 5.7 kV RMS Full Duplex 25 Mbps Signal and Power Isolated RS-485 Transceiver with ±15 kV IEC ESD   
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADM2867E.png" width="250"></p>  
+<p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADM2867E.png" width="350"></p>  
    
 ### Block Diagram   
 <p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADM2867E-FBL_Blockdiagram.png" alt="ADM2867E" width="450"></p>     

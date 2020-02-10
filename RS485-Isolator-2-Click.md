@@ -1,9 +1,9 @@
 RS485 Isolator 2 Click features ADM2867E a 5.7 kV rms signal and power isolated full duplex RS-485 transceiver from Analog Devices. The device also features cable invert pins, allowing the user to quickly correct reversed cable connection on A, B, Y, and Z bus pins while maintaining receiver full receiver fail-safe performance. This full duplex device allows for independent cable inversion of the driver and receiver for additional flexibility with high speed 25 Mbps data rate.  
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485_isolator_2_click.JPG" alt="RS485 Isolator 2" width="400" height="auto"></p>   
+<p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485_isolator_2_click.JPG" alt="RS485 Isolator 2" width="400"></p>   
 
 ### Block Diagram   
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485%20Isolator%202-BlockDiagram.png" width="550"></p>    
+<p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485%20Isolator%202-BlockDiagram.png" width="550"></p>    
 
 ## ADM2867EBRNZ-U3 
  
@@ -12,7 +12,7 @@ RS485 Isolator 2 Click features ADM2867E a 5.7 kV rms signal and power isolated 
 <p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADM2867E.png" width="250"></p>  
    
 ### Block Diagram   
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADM2867E-FBL_Blockdiagram.png" alt="ADM2867E" width="450"></p>     
+<p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADM2867E-FBL_Blockdiagram.png" alt="ADM2867E" width="450"></p>     
 
 ### Features  
 * 5.7 kV rms isolated full duplex RS-485/RS-422 transceiver   

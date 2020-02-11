@@ -19,6 +19,7 @@ software configurable input/output
 ### Product Image  
 
 ### Block Diagram   
+https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050%20Base%20Board.png
 
 ### Further Details
 See [product brief](../blob/master/FIX) for a summary of product features and benefits.

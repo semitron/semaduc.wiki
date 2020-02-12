@@ -19,7 +19,7 @@
 
     _Note: The color of the wires may vary._  
    
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Click_Board_Connection.JPG" alt="AD20SDIO" width="350"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Click_Board_Connection.JPG" alt="AD20SDIO" width="600"></p>  
  
 1. Connect EV–COG–AD4050 board to PC using USB Type B cable.    
     

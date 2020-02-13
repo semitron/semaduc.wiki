@@ -34,7 +34,7 @@
     
 1. Open Semaduc application for PC (Figure 1) and connect to an appropriate serial port (Figure 2)   
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="SEMADUC Application" width="400"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="SEMADUC Application" width="420"></p>  
   
     **_Figure 1_**  
     
@@ -49,6 +49,6 @@
 1. MCU should return the message you have sent in the RX: ﬁeld, and plot a message sampled from the AD-SDIO 2 click (Figure 3)     
     Now you can send text to verify your demo!   
 
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="Figure3" width="500" height="auto"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="SEMADUC Kit-GUI" width="400" height="auto"></p>  
   
     **_Figure 3_**  

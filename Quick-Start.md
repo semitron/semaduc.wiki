@@ -10,7 +10,7 @@
 1. Connect RS485 isolator 2 click to mikroBUS 2.   
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485%20isolator2%20click_to_MicroBus2.JPG" alt="RS485 isolator2" width="500"></p>  
 
-1. Connect click boards with wires as the picture shows:    
+1. Connect Click boards™ with wires as the picture shows:    
 
     A connector on AD-SDIO 2 click > Z  connector on RS485 isolator 2 click    
     GND on AD-SDIO 2 click > GND on RS485 isolator 2 click    

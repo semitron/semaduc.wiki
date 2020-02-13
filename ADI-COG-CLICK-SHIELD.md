@@ -1,5 +1,5 @@
 # ADI COG CLICK SHIELD     
-Interface board between the MCU board and up to two Click Boards™ via MikroBUS™   
+Interface board between the MCU board and up to two Click boards™ via MikroBUS™   
 <p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20CLICK%20SHIELD.JPG" alt="ADI COG CLICK SHIELD" width="350"></p>    
 
 ### Block Diagram   

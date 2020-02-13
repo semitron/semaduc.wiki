@@ -34,7 +34,7 @@
     
 1. Open Semaduc application for PC (Figure 1) and connect to an appropriate serial port (Figure 2)   
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="SEMADUC Application" width="420"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="SEMADUC Application" width="400"></p>  
   
     **_Figure 1_**  
     

@@ -25,7 +25,7 @@
     
     _Note: Turn the switch ON and the LED 1 and LED 2 will illuminate._   
   
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV%E2%80%93COG%E2%80%93AD4050-board_to_PC.JPG" width="500"></p>
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV%E2%80%93COG%E2%80%93AD4050-board_to_PC.JPG" width="400"></p>
 
 
 1. EV-COG-AD4050 board ﬁrmware may be updated by dragging the demo.bin ﬁle to the drive that appears in Windows when USB is connected.          
@@ -34,11 +34,11 @@
     
 1. Open Semaduc application for PC (Figure 1) and connect to an appropriate serial port (Figure 2)   
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="Figure1" width="500" height="auto"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="SEMADUC Application" width="400"></p>  
   
     **_Figure 1_**  
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Serial_Port_Connection.JPG" alt="Figure2" width="500" height="auto"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Serial_Port_Connection.JPG" alt="Serial Port connection" width="400" height="auto"></p>  
   
     **_Figure 2_**  
 

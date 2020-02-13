@@ -2,13 +2,13 @@
 ## Through these 11 steps you will learn how to use the Semaduc Development Kit.   
  
 1. Connect ADI COG Click Shield to EV-COG-AD4050 board.    
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI_COG_Click%20_Shield_to_EV-COG-AD4050.JPG" alt="ADI COG" width="500"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI_COG_Click%20_Shield_to_EV-COG-AD4050.JPG" alt="ADI COG" width="400"></p>  
    
 1. Connect AD-SDIO 2 click to mikroBUS 1.     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD-SDIO%202Click_to_MicroBus1.JPG" alt="AD-SDIO"  width="500"></p>     
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD-SDIO%202Click_to_MicroBus1.JPG" alt="AD-SDIO"  width="400"></p>     
  
 1. Connect RS485 Isolator 2 click to mikroBUS 2.   
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485%20isolator2%20click_to_MicroBus2.JPG" alt="RS485 isolator2" width="500"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485%20isolator2%20click_to_MicroBus2.JPG" alt="RS485 isolator2" width="400"></p>  
 
 1. Connect Click boards™ with wires as the picture shows:    
 

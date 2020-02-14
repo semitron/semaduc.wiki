@@ -15,8 +15,8 @@ ADM2867E)
 * [AD-SDIO 2 Click](https://github.com/semitron/semaduc/wiki/AD-SDIO-2-Click): Quad-channel,
 software configurable input/output
 (Based on ADI part #: AD74413R)
-* [SEMADUC GUI](Gui)
-* [SEMADUC Embedded Software](SEMADUC-Embedded-Software)
+* [SEMADUC GUI](Gui): Windows application which runs protocol to exchange data with the SEMADUC Kit
+* [SEMADUC Embedded Software](SEMADUC-Embedded-Software): Embedded firmware which accesses RS485 and ADC data to send to SEMADUC GUI
 
 ### Product Image  
 

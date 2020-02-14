@@ -1,4 +1,5 @@
 # Reference documentation and download files
+* [SEMADUC Kit Product Brief](../blob/master/board_design/AnalogMax%20DAQ2_PB.pdf)
 * [SEMADUC GUI](../blob/master/)
 * [SEMADUC Embedded Software](../blob/master/)
 * BOM  
@@ -16,4 +17,3 @@
   - [ADI COG CLICK SHIELD](../blob/master/) 
   - [RS485 Isolator 2 Click](../blob/master/)
   - [AD-SDIO 2 Click](../blob/master/)
-* [SEMADUC Kit Product Brief](../blob/master/board_design/AnalogMax%20DAQ2_PB.pdf)

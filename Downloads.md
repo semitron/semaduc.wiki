@@ -1,9 +1,9 @@
 # Reference documentation and download files
 * [SEMADUC Kit Product Brief](../blob/master/board_design/AnalogMax%20DAQ2_PB.pdf)
-* [SEMADUC GUI](../Bill%20of%20Materials/05-047034-01-d_replacements_January2020.csv/blob/master/)
+* [SEMADUC GUI](../blob/master/)
 * [SEMADUC Embedded Software](../blob/master/)
 * BOM  
-  - [EV-COG-AD4050LZ](../blob/master/)  
+  - [EV-COG-AD4050LZ](../blob/master/Bill%20of%20Materials/05-047034-01-d_replacements_January2020.csv/blob/master/)  
   - [ADI COG CLICK SHIELD](../blob/master/) 
   - [RS485 Isolator 2 Click](../blob/master/)
   - [AD-SDIO 2 Click](../blob/master/)

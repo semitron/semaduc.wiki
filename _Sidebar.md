@@ -5,10 +5,10 @@
     * [ADI COG CLICK SHIELD](ADI-COG-CLICK-SHIELD)
     * [RS485 Isolator 2 Click](RS485-Isolator-2-Click)
     * [AD-SDIO 2 Click](AD-SDIO-2-Click)
- * [Quick Start](Quick-Start)
- * [GUI](Gui)
- * [Embedded Software](SEMADUC-Embedded-Software)
- * [Downloads](downloads)
+  * [Quick Start](Quick-Start)
+  * [GUI](Gui)
+  * [Embedded Software](SEMADUC-Embedded-Software)
+  * [Downloads](downloads)
 
 
 [SEMADUC]: https://github.com/semitron/semaduc/wiki

@@ -19,7 +19,7 @@ software configurable input/output
 * [SEMADUC Embedded Software](SEMADUC-Embedded-Software): Embedded firmware which accesses RS485 and ADC data to send to SEMADUC GUI
 
 ### Product Image    
-<p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/HomePageProductImage.png" alt="EV-COG-AD4050LZ" width="450"></p>    
+<p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/HomePageProductImage.png" alt="EV-COG-AD4050LZ" width="400"></p>    
 
 ### Block Diagram     
 <p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050%20Base%20BoardUpdated.png" alt="EV-COG-AD4050LZ" width="600"></p>   

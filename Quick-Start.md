@@ -19,7 +19,7 @@
 
     _Note: The color of supplied wires in the package may vary._  
    
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Click_Board_Connection.JPG" alt="AD20SDIO" width="600"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Click_Board_Connection.JPG" alt="AD20SDIO" width="500"></p>  
  
 1. Connect EV–COG–AD4050 board to PC using USB Type B cable.  
    (included in the packaging).
@@ -37,11 +37,11 @@ LED 3 diode will illuminate._
     
 1. Open Semaduc application for PC (Figure 1) and connect to an appropriate serial port (Figure 2).   
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="SEMADUC Application" width="400"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="SEMADUC Application" width="300"></p>  
   
     **_Figure 1_**  
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Serial_Port_Connection.JPG" alt="Serial Port connection" width="400" height="auto"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Serial_Port_Connection.JPG" alt="Serial Port connection" width="300"></p>  
   
     **_Figure 2_**  
 
@@ -51,6 +51,6 @@ LED 3 diode will illuminate._
 and plot a message sampled from the AD-SDIO 2 click (Figure 3).      
    Now you can send text to verify your demo!   
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="SEMADUC Kit-GUI" width="400" height="auto"></p>    
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="SEMADUC Kit-GUI" width="300" ></p>    
 
    **_Figure 3_**   

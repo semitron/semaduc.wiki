@@ -1,6 +1,5 @@
 # My menu  
 * [SEMADUC][SEMADUC]  
-
  * Hardware Components 
    * [EV-COG-AD4050LZ](EV-COG-AD4050LZ)
    * [ADI COG CLICK SHIELD](ADI-COG-CLICK-SHIELD)

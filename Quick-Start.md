@@ -51,6 +51,7 @@ LED 3 diode will illuminate._
 and plot a message sampled from the AD-SDIO 2 click (Figure 3).      
    Now you can send text to verify your demo!   
 
-<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="SEMADUC Kit-GUI" width="400" height="auto"></p>  
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="SEMADUC Kit-GUI" width="400" height="auto"></p>    
+
   
     **_Figure 3_**  

@@ -24,7 +24,9 @@
 1. Connect EV–COG–AD4050 board to PC using USB Type B cable.  
    (included in the packaging).
     
-    _Note: Turn the switch ON and the LED 1 and LED 2 will illuminate._   
+    _Note: Turn the switch ON and the MBED 
+diode, PWR diode, the LED 1 diode and 
+LED 3 diode will illuminate._   
   
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV%E2%80%93COG%E2%80%93AD4050-board_to_PC.JPG" width="400"></p>
 

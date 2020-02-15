@@ -49,12 +49,8 @@ LED 3 diode will illuminate._
       
 1. MCU should return the message you have sent in the RX: ﬁeld,
 and plot a message sampled from the AD-SDIO 2 click (Figure 3).      
-   Now you can send text to verify your demo!   
+   Now you can send text to verify your demo!     
 
- <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Serial_Port_Connection.JPG" alt="Serial Port connection" width="300"></p>  
-  
-    **_Figure 3_** 
-
-  <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="SEMADUC Kit-GUI" width="300" ></p>    
+   <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="SEMADUC Kit-GUI" width="300" ></p>    
 
    **_Figure 3_**   

@@ -18,9 +18,10 @@ software configurable input/output
 * [SEMADUC GUI](Gui): Windows application which runs protocol to exchange data with the SEMADUC Kit
 * [SEMADUC Embedded Software](SEMADUC-Embedded-Software): Embedded firmware which accesses RS485 and ADC data to send to SEMADUC GUI
 
-### Product Image  
+### Product Image    
+<p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/1.jpg" alt="EV-COG-AD4050LZ" width="600"></p>    
 
-### Block Diagram    
+### Block Diagram     
 <p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050%20Base%20BoardUpdated.png" alt="EV-COG-AD4050LZ" width="600"></p>   
 
 ### Further Details

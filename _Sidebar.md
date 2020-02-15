@@ -1,6 +1,7 @@
 # My menu  
-* [SEMADUC][SEMADUC]
- * Hardware Components
+* [SEMADUC][SEMADUC]  
+
+ * Hardware Components 
    * [EV-COG-AD4050LZ](EV-COG-AD4050LZ)
    * [ADI COG CLICK SHIELD](ADI-COG-CLICK-SHIELD)
    * [RS485 Isolator 2 Click](RS485-Isolator-2-Click)

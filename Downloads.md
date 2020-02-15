@@ -4,7 +4,7 @@
 * [SEMADUC Embedded Software](../blob/master/)
 * BOM  
   - [EV-COG-AD4050LZ](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/05-047034-01-d_replacements_January2020.csv)  
-  - [ADI COG CLICK SHIELD](../blob/master/) 
+  - [ADI COG CLICK SHIELD](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/ADI%20COG%20Click%20Shield_v101_Semitron.xlsx) 
   - [RS485 Isolator 2 Click](../blob/master/)
   - [AD-SDIO 2 Click](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/AD-SDIO_2_Click_v101.xlsx)
 * Schematics  

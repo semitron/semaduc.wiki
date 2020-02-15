@@ -1,5 +1,5 @@
 # How to run the demo?  
-## Through these 10 steps you will learn how to use the Semaduc Development Kit.   
+## Through these 10 steps you will learn how to use the SEMADUC Development Kit.   
  
 1. Connect ADI COG Click Shield to EV-COG-AD4050 board.    
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI_COG_Click%20_Shield_to_EV-COG-AD4050.JPG" alt="ADI COG" width="400"></p>  

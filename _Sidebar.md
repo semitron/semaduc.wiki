@@ -1,3 +1,15 @@
+const sidebarStyles = {
+  sidebar: {
+    width: 300
+  }
+};
+
+<Sidebar
+  styles={sidebarStyles}
+  // other sidebar props
+>
+</Sidebar>  
+
 # My menu
 * [SEMADUC][SEMADUC]
   * Hardware Components

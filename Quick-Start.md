@@ -31,11 +31,11 @@ LED 3 diode will illuminate._
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV%E2%80%93COG%E2%80%93AD4050-board_to_PC.JPG" width="400"></p>
 
 
-1. EV-COG-AD4050 board ﬁrmware may be updated by dragging the demo.bin ﬁle to the drive that appears in Windows when USB is connected.          
+1. EV-COG-AD4050 board ﬁrmware may be updated by dragging the demo.bin ﬁle to the drive that appears in Windows when USB is connected.        
       
-1. Press RST button to restart the board and start ﬁrmware.      
+1. Press RST button to restart the board and start the application.      
     
-1. Open Semaduc application for PC (Figure 1) and connect to an appropriate serial port (Figure 2)   
+1. Open Semaduc application for PC (Figure 1) and connect to an appropriate serial port (Figure 2).   
     
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="SEMADUC Application" width="400"></p>  
   
@@ -45,13 +45,12 @@ LED 3 diode will illuminate._
   
     **_Figure 2_**  
 
-1. Type text to send in the TX: ﬁeld      
+1. Type text in the TX: ﬁeld and click send or hit enter to send your message.   
+      
+1. MCU should return the message you have sent in the RX: ﬁeld,
+and plot a message sampled from the AD-SDIO 2 click (Figure 3).      
+   Now you can send text to verify your demo!   
 
-1. Click send or hit enter to send your message.     
-
-1. MCU should return the message you have sent in the RX: ﬁeld, and plot a message sampled from the AD-SDIO 2 click (Figure 3)     
-    Now you can send text to verify your demo!   
-
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="SEMADUC Kit-GUI" width="400" height="auto"></p>  
+<p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="SEMADUC Kit-GUI" width="400" height="auto"></p>  
   
     **_Figure 3_**  

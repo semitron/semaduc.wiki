@@ -5,10 +5,10 @@
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI_COG_Click%20_Shield_to_EV-COG-AD4050.JPG" alt="ADI COG" width="300"></p>  
    
 1. Connect AD-SDIO 2 click to mikroBUS™ 1.    
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD-SDIO%202Click_to_MicroBus1.JPG" alt="AD-SDIO"  width="400"></p>     
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/AD-SDIO%202Click_to_MicroBus1.JPG" alt="AD-SDIO"  width="300"></p>     
  
 1. Connect RS485 Isolator 2 click to mikroBUS™ 2.   
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485%20isolator2%20click_to_MicroBus2.JPG" alt="RS485 isolator2" width="400"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/RS485%20isolator2%20click_to_MicroBus2.JPG" alt="RS485 isolator2" width="300"></p>  
 
 1. Connect Click boards™ with wires as the picture shows:    
 
@@ -28,7 +28,7 @@
 diode, PWR diode, the LED 1 diode and 
 LED 3 diode will illuminate._   
   
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV%E2%80%93COG%E2%80%93AD4050-board_to_PC.JPG" width="400"></p>
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV%E2%80%93COG%E2%80%93AD4050-board_to_PC.JPG" width="300"></p>
 
 
 1. EV-COG-AD4050 board ﬁrmware may be updated by dragging the demo.bin ﬁle to the drive that appears in Windows when USB is connected.        

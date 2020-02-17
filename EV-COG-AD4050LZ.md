@@ -39,6 +39,6 @@ The _ADuCM4050_ microcontroller unit (MCU) is an ultra low power integrated micr
 
 ## Reference documentation  
 * [BOM](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/05-047034-01-d_replacements_January2020.csv)
-* [Schematics](-Comming Soon)
-* [CAD](../blob/master/FIX)
+* [Schematics](- Comming Soon)
+* [CAD](- Comming Soon)
 

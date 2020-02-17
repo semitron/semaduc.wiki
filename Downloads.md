@@ -1,6 +1,6 @@
 # Reference documentation and download files
 * [SEMADUC Kit Product Brief](../blob/master/board_design/AnalogMax%20DAQ2_PB.pdf)
-* [SEMADUC GUI](../blob/master/)
+* [SEMADUC GUI](https://github.com/semitron/semaduc/blob/master/SEMADUC_v100.rar)
 * [SEMADUC Embedded Software](https://github.com/semitron/semaduc/blob/master/SEMADUC_Embedded.zip)
 * BOM  
   - [EV-COG-AD4050LZ](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/05-047034-01-d_replacements_January2020.csv)  

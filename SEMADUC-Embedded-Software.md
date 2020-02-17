@@ -9,7 +9,8 @@ The code can be edited and compiled using the IDE as shown below.
 
 
 ## AD-SDIO click Source Code Explanation
-![MikroE](http://www.mikroe.com/img/designs/beta/logo_small.png)
+
+A chart describing software flow can be found (here)[].
 
 ## Library Description
 

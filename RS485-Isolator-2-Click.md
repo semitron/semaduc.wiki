@@ -30,4 +30,4 @@ RS485 Isolator 2 Click features ADM2867E a 5.7 kV rms signal and power isolated 
 ## Reference documentation  
 * [BOM](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/PP%20-%20RS485_Isolator_2_click_v101%20-%20BOM.xlsx)
 * [Schematics](https://github.com/semitron/semaduc/blob/master/Schematics/RS485_Isolator_2_click_v101_Schematic.PDF)
-* [CAD](../blob/master/FIX)
+* [CAD](https://github.com/semitron/semaduc/blob/master/CAD/RS485_Isolator_2_click_v101_CAD.zip)

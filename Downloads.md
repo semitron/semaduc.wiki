@@ -1,5 +1,5 @@
 # Reference documentation and download files
-* [SEMADUC Kit Product Brief](../blob/master/board_design/AnalogMax%20DAQ2_PB.pdf)
+* [SEMADUC Kit Product Brief](https://github.com/semitron/semaduc/blob/master/Product%20Brief/SEMADUC_PB.pdf)
 * [SEMADUC GUI](https://github.com/semitron/semaduc/blob/master/SEMADUC_v100.rar)
 * [SEMADUC Embedded Software](https://github.com/semitron/semaduc/blob/master/SEMADUC_Embedded.zip)
 * BOM  

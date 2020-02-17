@@ -8,4 +8,4 @@ Interface board between the MCU board and up to two Click boards™ via MikroBUS
 ## Reference documentation  
 * [BOM](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/ADI%20COG%20Click%20Shield_v101_Semitron.xlsx)
 * [Schematics](https://github.com/semitron/semaduc/blob/master/Schematics/ADI%20COG%20Click%20Shield_v101_Semitron_Schematic.PDF)
-* [CAD](../blob/master/FIX)
+* [CAD](https://github.com/semitron/semaduc/blob/master/CAD/ADI%20COG%20Click%20Shield_v101_Semitron_CAD.zip)

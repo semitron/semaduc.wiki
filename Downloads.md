@@ -1,6 +1,6 @@
 # Reference documentation and download files
 * [SEMADUC Kit Product Brief](https://github.com/semitron/semaduc/blob/master/Product%20Brief/SEMADUC_PB.pdf)
-* [SEMADUC GUI](https://github.com/semitron/semaduc/blob/master/SEMADUC_v100.rar)
+* [SEMADUC GUI](https://github.com/semitron/semaduc/blob/master/SEMADUC_v100.zip)
 * [SEMADUC Embedded Software](https://github.com/semitron/semaduc/blob/master/SEMADUC_Embedded.zip)
 * BOM  
   - [EV-COG-AD4050LZ](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/05-047034-01-d_replacements_January2020.csv)  

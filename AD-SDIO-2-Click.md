@@ -26,5 +26,5 @@ The AD74413R is a quad-channel software configurable input/output solution for b
 ## Reference documentation  
 * [BOM](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/AD-SDIO_2_Click_v101.xlsx)
 * [Schematics](https://github.com/semitron/semaduc/blob/master/Schematics/AD-SDIO_2_Click_v101_Schematic.PDF)
-* [CAD](../blob/master/FIX)
+* [CAD](https://github.com/semitron/semaduc/blob/master/CAD/AD-SDIO_2_Click_v101_CAD.zip)
 

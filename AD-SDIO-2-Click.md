@@ -22,3 +22,9 @@ The AD74413R is a quad-channel software configurable input/output solution for b
 * SPI-compatible    
 * Temperature range: −40°C to +105°C    
 * 64-lead LFCSP    
+
+## Reference documentation  
+* [BOM](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/AD-SDIO_2_Click_v101.xlsx)
+* [Schematics](https://github.com/semitron/semaduc/blob/master/Schematics/AD-SDIO_2_Click_v101_Schematic.PDF)
+* [CAD](../blob/master/FIX)
+

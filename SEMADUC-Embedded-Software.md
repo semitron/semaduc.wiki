@@ -8,30 +8,8 @@ The code can be edited and compiled using the IDE as shown below.
 
 
 
-## Source Code Explanation
+## AD-SDIO click Source Code Explanation
 ![MikroE](http://www.mikroe.com/img/designs/beta/logo_small.png)
-
----
-# AD-SDIO click
-
----
-
-
-#### Click library 
-
-- **Author**        : Nemanja Medakovic
-- **Date**          : Nov 2019.
-- **Type**          : SPI type
-
-
-# Software Support
-
-We provide a library for the AD-SDIO Click 
-as well as a demo application (example), developed using MikroElektronika 
-[compilers](http://shop.mikroe.com/compilers). 
-The demo can run on all the main MikroElektronika [development boards](http://shop.mikroe.com/development-boards).
-
-Package can be downloaded/installed directly form compilers IDE(recommended way), or downloaded from our LibStock, or found on mikroE github account. 
 
 ## Library Description
 
@@ -174,24 +152,11 @@ void application_task( void )
 >  - AD-SDIO 2 Click board.
 > 
 
-The full application code, and ready to use projects can be  installed directly form compilers IDE(recommneded) or found on LibStock page or mikroE GitHub accaunt.
-
 **Other mikroE Libraries used in the example:** 
 
 - MikroSDK.Board
 - MikroSDK.Log
 - Click.AdSdio
-
-**Additional notes and informations**
-
-Depending on the development board you are using, you may need 
-[USB UART click](http://shop.mikroe.com/usb-uart-click), 
-[USB UART 2 Click](http://shop.mikroe.com/usb-uart-2-click) or 
-[RS232 Click](http://shop.mikroe.com/rs232-click) to connect to your PC, for 
-development systems with no UART to USB interface available on the board. The 
-terminal available in all Mikroelektronika 
-[compilers](http://shop.mikroe.com/compilers), or any other terminal application 
-of your choice, can be used to read the message.
 
 
 

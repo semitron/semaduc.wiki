@@ -14,6 +14,6 @@
   - [AD-SDIO 2 Click](https://github.com/semitron/semaduc/blob/master/Schematics/AD-SDIO_2_Click_v101_Schematic.PDF)
 * CAD Files
   - [EV-COG-AD4050LZ](../blob/master/)  
-  - [ADI COG CLICK SHIELD](../blob/master/) 
-  - [RS485 Isolator 2 Click](../blob/master/)
-  - [AD-SDIO 2 Click](../blob/master/)
+  - [ADI COG CLICK SHIELD](https://github.com/semitron/semaduc/blob/master/CAD/ADI%20COG%20Click%20Shield_v101_Semitron_CAD.zip) 
+  - [RS485 Isolator 2 Click](https://github.com/semitron/semaduc/blob/master/CAD/RS485_Isolator_2_click_v101_CAD.zip)
+  - [AD-SDIO 2 Click](https://github.com/semitron/semaduc/blob/master/CAD/AD-SDIO_2_Click_v101_CAD.zip)

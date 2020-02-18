@@ -10,7 +10,7 @@ The code can be edited and compiled using the IDE as shown below.
 
 ## AD-SDIO click Source Code Explanation
 
-A chart describing software flow can be found (here)[https://github.com/semitron/semaduc/blob/master/AD_flow_chart_diagram.pdf].
+A chart describing software flow can be found [here](https://github.com/semitron/semaduc/blob/master/AD_flow_chart_diagram.pdf).  
 
 ## Library Description
 

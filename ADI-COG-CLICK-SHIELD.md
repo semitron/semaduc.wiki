@@ -1,17 +1,20 @@
 # ADI COG CLICK SHIELD     
 The ADI COG CLICK SHIELD is an interface board between the EV-COG-AD4050LZ (MCU) board allowing up to two Click boards™ to connect via MikroBUS™. The connection between these two boards uses high density connectors.
 
-_Attention:_ If disconnecting these two boards, it is important to insure that the boards are separated in a linear direction. Insure not to rotate or rock the boards to separate them as the torque on the connectors can cause them to break. See this video for clarification.
 
-
-<video src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20Shield.mp4" poster="poster.jpg" width="320" height="200" controls preload></video>
 
 
   
 <p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20CLICK%20SHIELD.JPG" alt="ADI COG CLICK SHIELD" width="350"></p>    
 
 ### Block Diagram   
-<p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20SHIELD%20%20-%20Block%20diagram.png" width="650"></p>  
+<p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20SHIELD%20%20-%20Block%20diagram.png" width="650"></p>
+
+
+_Attention:_ If disconnecting these two boards, it is important to insure that the boards are separated in a linear direction. Insure not to rotate or rock the boards to separate them as the torque on the connectors can cause them to break. See this video for clarification.
+
+
+<video src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20Shield.mp4" poster="poster.jpg" width="320" height="200" controls preload></video>  
 
 ## Reference documentation  
 * [BOM](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/ADI%20COG%20Click%20Shield_v101_Semitron.xlsx)

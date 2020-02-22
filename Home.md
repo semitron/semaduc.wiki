@@ -41,7 +41,14 @@ ANION: Do we want to link to Semitron or ADI pages above? Check when AD74413R is
 * [Embedded Software](SEMADUC-Embedded-Software)
 
 ## Reference documentation  
-* [BOM](../blob/master/FIX)
-* [Schematics](../blob/master/FIX)
-* [PCB Layout Files](../blob/master/FIX)
-* [SEMADUC Product Brochure](../blob/master/FIX)
+* BOM
+  * [EV-COG-AD4050LZ](../blob/master/Bill%20of%20Materials/05-047034-01-d_replacements_January2020.csv)
+  * [ADI COG CLICK SHIELD](../blob/master/Bill%20of%20Materials/ADI%20COG%20Click%20Shield_v101_Semitron.xlsx)
+  * [RS485 Isolator 2 Click](../blob/master/Bill%20of%20Materials/PP%20-%20RS485_Isolator_2_click_v101%20-%20BOM.xlsx)
+  * [AD-SDIO 2 Click](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/AD-SDIO_2_Click_v101.xlsx)
+* Schematics
+  * [ADI COG CLICK SHIELD](../blob/master/Schematics/ADI%20COG%20Click%20Shield_v101_Semitron_Schematic.PDF)
+  * [RS485 Isolator 2 Click](../blob/master/Schematics/RS485_Isolator_2_click_v101_Schematic.PDF)
+  * [AD-SDIO 2 Click](https://github.com/semitron/semaduc/blob/master/Schematics/AD-SDIO_2_Click_v101_Schematic.PDF)
+* [PCB Layout Files](Coming Soon)
+* [SEMADUC Product Brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf)

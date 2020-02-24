@@ -15,7 +15,7 @@ _Attention:_ If disconnecting these two boards, it is important to insure that t
 
 [![Disconnect ADI COG Click Shield and EV-COG base board](http://img.youtube.com/vi/FMA7wyIjcWg/0.jpg)](http://www.youtube.com/watch?v=FMA7wyIjcWg)  
 
-<a href="https://youtu.be/FMA7wyIjcWg"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20Click%20Shield_video_poster.png" width="500"/></a>
+<a href="https://youtu.be/FMA7wyIjcWg" target="_blank"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20Click%20Shield_video_poster.png" width="500"/></a>
 
 
 ## Reference documentation  

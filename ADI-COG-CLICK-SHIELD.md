@@ -13,8 +13,10 @@ The ADI COG CLICK SHIELD is an interface board between the EV-COG-AD4050LZ (MCU)
 
 _Attention:_ If disconnecting these two boards, it is important to insure that the boards are separated in a linear direction. Insure not to rotate or rock the boards as the torque can break the connectors. See this video for clarification.
 
+[![Disconnect ADI COG Click Shield and EV-COG base board](http://img.youtube.com/vi/FMA7wyIjcWg/0.jpg)](http://www.youtube.com/watch?v=FMA7wyIjcWg)  
 
-<video src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20Shield.mp4" poster="poster.jpg" width="320" height="200" controls preload></video>  
+<a href="https://youtu.be/FMA7wyIjcWg"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20Click%20Shield_video_poster.png" width="500"/></a>
+
 
 ## Reference documentation  
 * [BOM](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/ADI%20COG%20Click%20Shield_v101_Semitron.xlsx)

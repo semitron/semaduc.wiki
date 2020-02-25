@@ -11,6 +11,7 @@ _Attention:_ If disconnecting these two boards, it is important to insure that t
 
 <a href="https://youtu.be/FMA7wyIjcWg"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20Click%20Shield_video_poster.png" title="Click to watch" width="500"/></a>
 
+> **ctrl+click** on the video to open in a separate browser tab
 
 
 ## Reference documentation  

@@ -12,6 +12,9 @@ _Attention:_ If disconnecting these two boards, it is important to insure that t
 <a href="https://youtu.be/FMA7wyIjcWg"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20Click%20Shield_video_poster.png" title="Click to watch" width="500"/></a>
 
 
+[![](https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20Click%20Shield_video_poster.png)](https://youtu.be/FMA7wyIjcWg){:target="_blank"}
+
+
 ## Reference documentation  
 * [BOM](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/ADI%20COG%20Click%20Shield_v101_Semitron.xlsx)
 * [Schematics](https://github.com/semitron/semaduc/blob/master/Schematics/ADI%20COG%20Click%20Shield_v101_Semitron_Schematic.PDF)

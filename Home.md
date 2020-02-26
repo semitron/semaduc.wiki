@@ -25,7 +25,7 @@ software configurable input/output
 <p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050%20Base%20BoardUpdated.png" alt="EV-COG-AD4050LZ" width="600"></p>   
 
 ### Further Details
-See [product brief](../blob/master/FIX) for a summary of product features and benefits.
+See [product brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
 [Analog Devices ADM2867E](https://www.analog.com/en/products/adm2867e.html): Isolated RS-485/RS-422 transceiver  

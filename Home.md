@@ -28,9 +28,9 @@ software configurable input/output
 See [product brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
-[Analog Devices ADM2867E](https://www.analog.com/media/en/technical-documentation/data-sheets/ADM2867E.pdf): Isolated RS-485/RS-422 transceiver  
-[Analog Devices AD74413R](https://www.analog.com/media/en/technical-documentation/data-sheets/AD74413R.pdf): Quad channel software configurable I/O  
-[Analog Devices ADuCM4050](https://www.analog.com/media/en/technical-documentation/data-sheets/ADuCM4050.pdf): ARM® Cortex®-M4F  
+[Analog Devices ADM2867E](https://github.com/semitron/semaduc/blob/master/ADM2867E.pdf): Isolated RS-485/RS-422 transceiver  
+[Analog Devices AD74413R](https://github.com/semitron/semaduc/blob/master/AD74413R.pdf): Quad channel software configurable I/O  
+[Analog Devices ADuCM4050](https://github.com/semitron/semaduc/blob/master/ADuCM4050.pdf): ARM® Cortex®-M4F  
 
 ## Next Steps
 * [Quick Start](Quick-Start)

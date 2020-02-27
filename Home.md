@@ -32,9 +32,6 @@ See [product brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf) for a summary
 [Analog Devices AD74413R](https://www.analog.com/media/en/technical-documentation/data-sheets/AD74413R.pdf): Quad channel software configurable I/O  
 [Analog Devices ADuCM4050](https://www.semitron.de/ultra-low-power-mcu-enables-10-times-system-level-power-savings-and-floating-point-operation-in-iot-applications/): ARM® Cortex®-M4F  
 
-ANION: Do we want to link to Semitron or ADI pages above? Check when AD74413R is ready.
-
-
 ## Next Steps
 * [Quick Start](Quick-Start)
 * [SEMADUC GUI](GUI)

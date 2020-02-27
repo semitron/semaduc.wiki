@@ -30,7 +30,7 @@ See [product brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf) for a summary
 ### Featured Products
 [Analog Devices ADM2867E](https://github.com/semitron/semaduc/blob/master/ADM2867E.pdf): Isolated RS-485/RS-422 transceiver  
 [Analog Devices AD74413R](https://github.com/semitron/semaduc/blob/master/AD74413R.pdf): Quad channel software configurable I/O  
-[Analog Devices ADuCM4050](https://github.com/semitron/semaduc/blob/master/ADuCM4050.pdf): ARM® Cortex®-M4F  
+[Analog Devices ADuCM4050](https://github.com/semitron/semaduc/blob/master/ADuCM4050.pdf): ARM® Cortex®-M4F MCU with Integrated Power Management  
 
 ## Next Steps
 * [Quick Start](Quick-Start)

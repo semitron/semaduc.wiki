@@ -22,7 +22,7 @@ software configurable input/output
 <p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/HomePageProductImage.png" alt="EV-COG-AD4050LZ" width="400"></p>    
 
 ### Block Diagram     
-<p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050%20Base%20Board.png" alt="EV-COG-AD4050LZ" width="600"></p>   
+<p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/EV-COG-AD4050%20Base%20BoardNew.png" alt="EV-COG-AD4050LZ" width="600"></p>   
 
 ### Further Details
 See [product brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf) for a summary of product features and benefits.

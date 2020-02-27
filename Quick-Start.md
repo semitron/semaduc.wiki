@@ -19,7 +19,7 @@
 
     _Note: The color of supplied wires in the package may vary._  
    
-   ANION:Update Image  
+   ANION: Update Image  
 
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Click_Board_Connection.JPG" alt="AD20SDIO" width="500"></p>  
  

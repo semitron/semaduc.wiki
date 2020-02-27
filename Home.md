@@ -28,7 +28,7 @@ software configurable input/output
 See [product brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
-[Analog Devices ADM2867E](https://www.analog.com/en/products/adm2867e.html): Isolated RS-485/RS-422 transceiver  
+[Analog Devices ADM2867E](https://www.analog.com/media/en/technical-documentation/data-sheets/ADM2867E.pdf): Isolated RS-485/RS-422 transceiver  
 [Analog Devices AD74413R](https://www.analog.com/media/en/technical-documentation/data-sheets/AD74413R.pdf): Quad channel software configurable I/O  
 [Analog Devices ADuCM4050](https://www.semitron.de/ultra-low-power-mcu-enables-10-times-system-level-power-savings-and-floating-point-operation-in-iot-applications/): ARM® Cortex®-M4F  
 

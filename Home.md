@@ -44,6 +44,7 @@ See [product brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf) for a summary
   * [RS485 Isolator 2 Click](../blob/master/Bill%20of%20Materials/PP%20-%20RS485_Isolator_2_click_v101%20-%20BOM.xlsx)
   * [AD-SDIO 2 Click](https://github.com/semitron/semaduc/blob/master/Bill%20of%20Materials/AD-SDIO_2_Click_v101.xlsx)
 * Schematics
+  * [EV-COG-AD4050LZ](../blob/master/Schematics/aducm4050_cog_schematic.pdf)
   * [ADI COG CLICK SHIELD](../blob/master/Schematics/ADI%20COG%20Click%20Shield_v101_Semitron_Schematic.PDF)
   * [RS485 Isolator 2 Click](../blob/master/Schematics/RS485_Isolator_2_click_v101_Schematic.PDF)
   * [AD-SDIO 2 Click](https://github.com/semitron/semaduc/blob/master/Schematics/AD-SDIO_2_Click_v101_Schematic.PDF)

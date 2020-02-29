@@ -17,6 +17,15 @@ By looking at an ASCII table, you can verify the correct bit states of the messa
 
 ## SEMADUC serial protocol documentation  
 
-SEMADUC serial protocol is a serial communication protocol, where master (PC) sends message and slave (EV-COG AD4050LZ) responds with message that contains loopbacked message from (RS485 isolator 2 click), and same message sampled from(AD-SDIO 2 click).
+SEMADUC serial protocol is a serial communication protocol, where master (PC) sends message and slave (EV-COG AD4050LZ) responds with message that contains loopbacked message from (RS485 isolator 2 click), and same message sampled from(AD-SDIO 2 click).  
+>  The Baud Rate is 115,200.  
 
-<START_BYTE><PROTOCOL_VERSION><...DATA...><END_BYTE>
+<START_BYTE><PROTOCOL_VERSION><...DATA...><END_BYTE>  
+
+| FORMAT | DESCRIPTION | SIZE |
+|--------|-------------|------|
+| START_BYTE | '0x02' | 1 byte |
+| PROTOCOL_VERSION | '0x01' | 1 byte |
+| DATA | Data payload | 1byte - 100 bytes |
+| CRC | CRC8 of payload | 1 byte |
+| END_BYTE | '0x03' | 1 byte |

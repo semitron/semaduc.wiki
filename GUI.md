@@ -9,7 +9,7 @@ You can type a short message into the "TX" edit box. This message is sent to the
 
 The RS485 TX port is also connected to its RX port. This data is received by the processor and transmitted to the PC via the USB connection. This message reception is verified by looking at the message in the "RX" edit box in the GUI.
 
-<img src="https://github.com/semitron/semaduc/blob/master/Images/GUI_message.png" alt="ADI COG" title="ADI COG" width="600">
+<img src="https://github.com/semitron/semaduc/blob/master/Images/GUI_message.png" alt="ADI COG" title="ADI COG" width="560">
 
 By looking at an ASCII table, you can verify the correct bit states of the message, and experiment with different messages to confirm functionality. The GUI is a starting point which illustrates the ability to communicate with the SEMADUC kit. You can create your own PC application and also modify the EV-COG_AD4050 to further extend the functionality, support other on board peripherals, or communicate with additional Click boards™. 
 

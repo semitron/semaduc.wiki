@@ -1,4 +1,3 @@
-# ADI COG CLICK SHIELD     
 The ADI COG CLICK SHIELD is an interface board between the EV-COG-AD4050LZ (MCU) board allowing up to two Click boards™ to connect via MikroBUS™. The connection between these two boards uses high density connectors.
   
 <p align="center"><img src="https://github.com/semitron/semaduc/blob/master/Images/ADI%20COG%20CLICK%20SHIELD.JPG" alt="ADI COG CLICK SHIELD" width="350"></p>    

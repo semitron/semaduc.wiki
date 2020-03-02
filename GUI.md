@@ -17,8 +17,7 @@ By looking at an ASCII table, you can verify the correct bit states of the messa
 
 ### SEMADUC serial protocol documentation  
 
-SEMADUC serial protocol is a serial communication protocol, where master (PC) sends message and slave (EV-COG AD4050LZ) responds with message that contains loop backed message from (RS485 isolator 2 click), and same message sampled from(AD-SDIO 2 click).  
->  The Baud Rate is 115,200.  
+SEMADUC serial protocol is a serial communication protocol operating at Baud Rate 115200, where the master (GUI) sends a message and the slave (EV-COG AD4050LZ firmware) responds with a message that contains the loop backed message from (RS485 isolator 2 click), and the same message sampled from(AD-SDIO 2 click).   
 
 <START_BYTE><PROTOCOL_VERSION><...DATA...><END_BYTE>  
 

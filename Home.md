@@ -34,7 +34,7 @@ See [product brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf) for a summary
 
 ## Next Steps
 * [Quick Start](Quick-Start)
-* [SEMADUC GUI](GUI)
+* [SEMADUC GUI](SEMADUC-GUI)
 * [Embedded Software](SEMADUC-Embedded-Software)
 
 ## Reference documentation  

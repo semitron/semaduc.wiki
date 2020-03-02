@@ -1,5 +1,3 @@
-# SEMADUC Embedded Software
-
 ## Tools Installation and Source Code Acess
 The SEMADUC Embedded Software can be downloaded [here](https://github.com/semitron/semaduc/blob/master/SEMADUC_Embedded.zip). It is compiled and built using the Analog Devices CrossCore Embedded Studio IDE. This IDE can be downloaded [here](https://wiki.analog.com/resources/eval/user-guides/ev-cog-ad4050lz/tools/cces_download).
 

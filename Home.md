@@ -48,5 +48,9 @@ See [product brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf) for a summary
   * [ADI COG CLICK SHIELD](../blob/master/Schematics/ADI%20COG%20Click%20Shield_v101_Semitron_Schematic.PDF)
   * [RS485 Isolator 2 Click](../blob/master/Schematics/RS485_Isolator_2_click_v101_Schematic.PDF)
   * [AD-SDIO 2 Click](https://github.com/semitron/semaduc/blob/master/Schematics/AD-SDIO_2_Click_v101_Schematic.PDF)
-* [PCB Layout Files](Coming Soon)
+* [PCB Layout Files]
+  * [EV-COG-AD4050LZ](../blob/master/CAD/ev-cog-ad4050lzboarddesigndatabase.zip)
+  * [ADI COG CLICK SHIELD](../blob/master/CAD/ADI%20COG%20Click%20Shield_v101_Semitron_CAD.zip)
+  * [RS485 Isolator 2 Click](../blob/master/CAD/RS485_Isolator_2_click_v101_CAD.zip)
+  * [AD-SDIO 2 Click](../blob/master/CAD/AD-SDIO_2_Click_v101_CAD.zip)
 * [SEMADUC Product Brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf)

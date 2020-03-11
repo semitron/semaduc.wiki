@@ -40,5 +40,5 @@ The _ADuCM4050_ microcontroller unit (MCU) is an ultra low power integrated micr
 ## Reference documentation  
 * [BOM](../blob/master/Bill%20of%20Materials/05-047034-01-d_replacements_January2020.csv)
 * [Schematics](../blob/master/Schematics/aducm4050_cog_schematic.pdf)
-* [CAD](- Coming Soon)
+* [CAD](../blob/master/CAD/ev-cog-ad4050lzboarddesigndatabase.zip)
 

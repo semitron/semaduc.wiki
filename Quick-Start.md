@@ -19,8 +19,7 @@
 
     _Note: The color of supplied wires in the package may vary._  
    
-   ANION: Update Image  
-
+  
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Click_Board_ConnectionNew.JPG" alt="Click_Board_Connection" width="500"></p>  
 
 

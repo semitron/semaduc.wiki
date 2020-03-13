@@ -21,7 +21,7 @@
    
    ANION: Update Image  
 
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Click_Board_Connection.JPG" alt="AD20SDIO" width="500"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Click_Board_ConnectionNew.JPG" alt="Click_Board_Connection" width="500"></p>  
  
 1. Connect EV–COG–AD4050 board to PC using USB Type B cable.  
    (included in the packaging).
@@ -29,7 +29,7 @@
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV%E2%80%93COG%E2%80%93AD4050-board_to_PC.JPG" width="300"></p>
 
 
-1. Turn the switch ON and the MBED diode, PWR diode, the LED 1 diode and LED 3 diode will illuminate.          
+1. Turn the switch _ON_ and the _MBED_ diode, _PWR_ diode, the _LED 1_ diode and _LED 3_ diode will illuminate.          
       
 1. Open Semaduc application for PC (Figure 1) and connect to an appropriate serial port (Figure 2). Type text in the TX: field and click send or hit enter to send your message.     
     

@@ -12,10 +12,10 @@
 
 1. Connect Click boards™ with wires as the picture shows:    
 
-    A connector on AD-SDIO 2 Click > A connector on RS485 Isolator 2 Click
-    GND on AD-SDIO 2 Click > GND on RS485 Isolator 2 Click      
+    A connector on AD-SDIO 2 Click > A connector on RS485 Isolator 2 Click     
+    GND on AD-SDIO 2 Click > GND on RS485 Isolator 2 Click       
     Y connector on RS485 Isolator 2 Click > A connector on RS485 Isolator 2 Click    
-    Z connector on RS485 Isolator 2 Click > B connector on RS485 Isolator 2 Click   
+    Z connector on RS485 Isolator 2 Click > B connector on RS485 Isolator 2 Click     
 
     _Note: The color of supplied wires in the package may vary._  
    

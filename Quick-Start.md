@@ -33,13 +33,13 @@
       
 1. Open Semaduc application for PC (Figure 1) and connect to an appropriate serial port (Figure 2). Type text in the TX: field and click send or hit enter to send your message.     
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="SEMADUC Application" width="300"></p>  
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Semaduc_Application.JPG" alt="SEMADUC Application" width="300"><br><b><i>&nbsp;&nbsp; Figure 1</i></b></p>  
   
-    **_Figure 1_**  
+     
     
-    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Serial_Port_Connection.JPG" alt="Serial Port connection" width="300"></p>  
+    <p>&nbsp;<img src="https://github.com/semitron/semaduc/blob/master/Images/Serial_Port_Connection.JPG" alt="Serial Port connection" width="300"><br><b><i>&nbsp; Figure 2</i></b></p>  
   
-    **_Figure 2_**  
+    
 
 1. MCU should return the message you
 have sent in the RX: field, and plot a

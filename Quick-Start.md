@@ -24,8 +24,7 @@
 
 
  
-1. Connect EV–COG–AD4050 board to PC using USB Type B cable.  
-   (included in the packaging).
+1. Connect EV–COG–AD4050 board to PC using USB Type B cable (included in the packaging).
     
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/EV%E2%80%93COG%E2%80%93AD4050-board_to_PC.JPG" width="300"></p>
 

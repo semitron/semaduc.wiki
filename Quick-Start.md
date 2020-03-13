@@ -17,7 +17,7 @@
     Y connector on RS485 Isolator 2 Click > A connector on RS485 Isolator 2 Click    
     Z connector on RS485 Isolator 2 Click > B connector on RS485 Isolator 2 Click     
 
-    _Note: The color of supplied wires in the package may vary._  
+    > **Note:** The color of supplied wires in the package may vary.  
    
   
     <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Click_Board_ConnectionNew.JPG" alt="Click_Board_Connection" width="500"></p>  
@@ -46,10 +46,9 @@ have sent in the RX: field, and plot a
 message sampled from the AD-SDIO
 2 click (Figure 3).     
 
-   <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="SEMADUC Kit-GUI" width="300" ></p>    
+    <p><img src="https://github.com/semitron/semaduc/blob/master/Images/Sampled_Plot.JPG" alt="SEMADUC Kit-GUI" width="300" ><br><b><i> Figure 3</i></b></p>    
 
-   **_Figure 3_**    
- 
-  _NOTE: When necessary, EV-COG AD4050 board firmware may be updated. This is done by simply dragging the new firmware (.bin) file to the drive
+    
+  > **NOTE:** When necessary, EV-COG AD4050 board firmware may be updated. This is done by simply dragging the new firmware (.bin) file to the drive
 that appears in Windows when USB cable is connected to the board and the board is powered up as previously described. The latest firmware and
-application versions are available for download at the product wiki page._  
+application versions are available for download at the product wiki page. 

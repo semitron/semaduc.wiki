@@ -1,6 +1,6 @@
 # Reference documentation and download files
 * [SEMADUC Kit Product Brief](../blob/master/Product%20Brief/SEMADUC_PB.pdf)
-* [SEMADUC GUI](../blob/master/SEMADUC_v100.zip)
+* [SEMADUC GUI](../blob/master/SEMADUC_v101.zip)
 * [SEMADUC Embedded Software](../blob/master/SEMADUC_Embedded.zip)
 * BOM  
   - [EV-COG-AD4050LZ](../blob/master/Bill%20of%20Materials/05-047034-01-d_replacements_January2020.csv)  
